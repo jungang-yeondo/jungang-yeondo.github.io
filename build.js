@@ -480,7 +480,8 @@ add('/projects/gallery/', {
 });
 // 블로그 자동 연동 안내 (최근 업데이트 = blogfeed.js가 마지막으로 블로그를 읽은 시각, 한국시간)
 const syncAt = (() => { const d = new Date(feed.updated || ''); if (isNaN(d)) return ''; const k = new Date(d.getTime() + 9 * 3600e3); const p = (n) => String(n).padStart(2, '0'); return `${k.getUTCFullYear()}. ${p(k.getUTCMonth() + 1)}. ${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())}`; })();
-const syncBar = `<div class="bf-sync"><span class="live"><i></i>블로그 자동 연동</span><span>매일 <b>오전 11시</b> · <b>오후 5시</b> 새 글 반영</span>${syncAt ? `<span class="at">최근 업데이트 ${syncAt}</span>` : ''}</div>`;
+// 반영 버튼: 통계 제외(?notrack=1)를 켠 브라우저(관리자 본인)에게만 보임 → GitHub 배포 화면에서 Run workflow
+const syncBar = `<div class="bf-sync"><span class="live"><i></i>블로그 자동 연동</span><span>블로그 업로드 <b>즉시 반영</b></span><a class="bf-run" href="https://github.com/jungang-yeondo/jungang-yeondo.github.io/actions/workflows/pages.yml" target="_blank" rel="noopener" hidden>↻ Run workflow</a>${syncAt ? `<span class="at">최근 업데이트 ${syncAt}</span>` : ''}</div><script>try{if(localStorage.getItem('jy_notrack')==='1')document.querySelectorAll('.bf-run').forEach(function(a){a.hidden=false})}catch(e){}</script>`;
 const SB = hasFile('/uploads/banner-stories.jpg') ? '/uploads/banner-stories.jpg' : proj.banner;
 add('/projects/stories/', {
   desc: '중앙연도 주문제작 사례 — 규격품으로 맞지 않는 연도·덕트·부속을 도면과 현장 조건에 맞춰 제작한 실제 사례입니다.',

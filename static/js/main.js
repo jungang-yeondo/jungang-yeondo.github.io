@@ -83,3 +83,27 @@
   var sx=0,sy=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
   lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))show(cur+(dx<0?1:-1));else if(dy>90&&Math.abs(dy)>Math.abs(dx))close();},{passive:true});
 })();
+// 하위 메뉴(lnb): 지금 보고 있는 메뉴가 휴대폰 화면 밖으로 잘리지 않게 가운데로 밀어 두기
+(function(){var w=document.querySelector('.lnb .wrap'),a=w&&w.querySelector('a[aria-current="true"]');if(!a||w.scrollWidth<=w.clientWidth)return;w.scrollLeft=Math.max(0,a.offsetLeft-(w.clientWidth-a.offsetWidth)/2);})();
+// 주문제작: 분류 버튼 · 검색 (블로그 제목의 한글 이름·코드 기준)
+(function(){
+  var box=document.getElementById('sfCats'),q=document.getElementById('sfQ');if(!box||!q)return;
+  var cards=[].slice.call(document.querySelectorAll('.bf a[data-story]')),none=document.getElementById('sfNone'),cur='전체';
+  function draw(){var k=q.value.trim().toLowerCase().replace(/\s+/g,''),n=0;cards.forEach(function(c){var t=c.textContent.toLowerCase().replace(/\s+/g,'');var ok=(cur==='전체'||c.dataset.cat===cur)&&(!k||t.indexOf(k)>-1);c.hidden=!ok;if(ok)n++;});none.hidden=n>0;}
+  box.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.c;box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw();});});
+  q.addEventListener('input',draw);
+})();
+// 주문제작 카드: 누르면 사이트 안 팝업 (사진 · 요약 · 견적 문의), 전체 글은 '블로그에서 전체 보기'
+(function(){
+  var cards=document.querySelectorAll('.bf a[data-story]');if(!cards.length)return;
+  var m=document.createElement('div');m.className='sm';m.hidden=true;m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');
+  m.innerHTML='<div class="sm-box"><button class="sm-x" type="button" aria-label="닫기">×</button><div class="sm-ph"><img alt=""><div class="sm-th"></div></div><div class="sm-tx"><span class="sm-c"></span><h3></h3><p></p><div class="sm-btn"><a class="sm-q" href="/support/contact/">이 형태로 견적 문의</a><a class="sm-k" href="https://pf.kakao.com/_Irixan/chat" target="_blank" rel="noopener">카카오톡 문의</a><a class="sm-b" target="_blank" rel="noopener">블로그에서 전체 보기 →</a></div></div></div>';
+  document.body.appendChild(m);
+  var im=m.querySelector('.sm-ph img'),th=m.querySelector('.sm-th'),last=null;
+  function close(){m.hidden=true;document.documentElement.style.overflow='';if(last&&last.focus)last.focus();}
+  function open(a){last=a;var imgs=(a.dataset.imgs||'').split('|').filter(Boolean);im.src=imgs[0]||'';im.alt=a.querySelector('b').textContent;th.innerHTML='';if(imgs.length>1)imgs.forEach(function(s,i){var t=new Image();t.src=s;t.alt='';if(!i)t.className='on';t.onclick=function(){im.src=s;th.querySelectorAll('img').forEach(function(x){x.className=x===t?'on':''})};th.appendChild(t);});
+    m.querySelector('.sm-c').textContent=(a.dataset.cat||'')+(a.dataset.date?' · '+a.dataset.date.replace(/-/g,'. '):'');m.querySelector('h3').textContent=a.querySelector('b').textContent;var p=m.querySelector('.sm-tx p');p.textContent=a.dataset.ex?a.dataset.ex+(a.dataset.ex.length>=200?'…':''):'';p.hidden=!a.dataset.ex;m.querySelector('.sm-b').href=a.href;
+    m.hidden=false;document.documentElement.style.overflow='hidden';m.querySelector('.sm-x').focus();}
+  [].forEach.call(cards,function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();open(a);});});
+  m.querySelector('.sm-x').onclick=close;m.addEventListener('click',function(e){if(e.target===m)close();});document.addEventListener('keydown',function(e){if(!m.hidden&&e.key==='Escape')close();});
+})();

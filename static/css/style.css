@@ -751,3 +751,30 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .cta h2,.cta a.tel{color:#111418;text-shadow:0 1px 0 rgba(255,255,255,.35)}
 .cta .label{color:#9c1c23!important}
 .cta p,.cta .mail{color:#1b1f24;opacity:1}
+/* 주문제작: 분류 · 검색 */
+.sf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:0 0 24px}
+.sf .filters{margin:0}
+.sf .filters span{opacity:.6;font-size:.85em;margin-left:2px}
+.sf input{flex:0 1 300px;min-width:0;font:inherit;font-size:15px;padding:10px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.bf a[hidden]{display:none}
+#sfNone{margin:8px 0 24px}
+@media (max-width:700px){.sf input{flex:1 1 100%}}
+/* 주문제작 팝업 */
+.sm{position:fixed;inset:0;z-index:200;background:rgba(5,8,14,.86);display:flex;align-items:center;justify-content:center;padding:24px}
+.sm[hidden]{display:none}
+.sm-box{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);width:min(1080px,100%);max-height:calc(100dvh - 48px);background:var(--bg);border:1px solid var(--line);overflow:auto}
+.sm-ph{background:#05080e;display:flex;flex-direction:column}
+.sm-ph>img{width:100%;flex:1;min-height:0;max-height:72vh;object-fit:contain;display:block}
+.sm-th{display:flex;gap:6px;padding:8px}.sm-th:empty{display:none}
+.sm-th img{width:64px;height:64px;object-fit:cover;cursor:pointer;opacity:.55;border:2px solid transparent}.sm-th img.on{opacity:1;border-color:var(--red)}
+.sm-tx{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.sm-c{font-size:13px;color:var(--red);font-weight:600}
+.sm-tx h3{margin:0;font-size:clamp(20px,2.2vw,26px);line-height:1.35;word-break:keep-all}
+.sm-tx p{margin:0;color:var(--muted);line-height:1.75;word-break:keep-all}
+.sm-btn{margin-top:auto;display:flex;flex-direction:column;gap:8px;padding-top:12px}
+.sm-btn a{display:block;text-align:center;padding:13px 16px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--ink)}
+.sm-btn .sm-q{background:var(--red);border-color:var(--red);color:#fff}
+.sm-btn .sm-k{background:#FEE500;border-color:#FEE500;color:#191919}
+.sm-btn .sm-b{font-weight:500;color:var(--muted)}
+.sm-x{position:absolute;top:6px;right:8px;z-index:2;background:none;border:0;color:var(--ink);font-size:34px;line-height:1;padding:6px 10px;cursor:pointer}
+@media (max-width:760px){.sm{padding:0;align-items:stretch}.sm-box{grid-template-columns:1fr;max-height:100dvh;height:100%;border:0}.sm-ph>img{max-height:52vh}.sm-x{color:#fff;text-shadow:0 1px 4px #000}}

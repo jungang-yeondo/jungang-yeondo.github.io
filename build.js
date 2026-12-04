@@ -44,7 +44,20 @@ const ADDR_EN = '65, Jeonggeum-ro 238beon-gil, Gasan-myeon, Pocheon-si, Gyeonggi
 
 const stories = list(feed.posts).filter((p) => p && p.url && p.title);
 const BLOG_URL = feed.blog || 'https://blog.naver.com/jungangyeondo';
-const storyCards = (a) => `<div class="bf">${a.map((p) => `<a href="${esc(p.url)}" target="_blank" rel="noopener"><span class="ph">${p.image ? img(p.image, p.title) : ''}</span><b>${esc(p.title)}</b></a>`).join('')}</div>`;
+// 주문제작 분류: 제목의 한글 이름으로 먼저, 없으면 괄호 안 코드로 (블로그 제목 규칙 '한글 이름 (코드) – 특징')
+const STORY_CATS = [['곡관', /곡관/, /\bEL/], ['합류관', /합류/, /\b(MT|NT|SR)\b/], ['댐퍼', /댐퍼/, /\bDV\b/], ['후드', /후드/, null], ['삿갓', /삿갓/, /\b(SK|EC)\b/], ['연결관 · 플랜지', /오발|타원|주름관|직관|플랜지|연결/, /\b(FD|BJ|CF)\b/]];
+const storyCat = (t) => {
+  const name = String(t || '').split(/\s[–-]\s/)[0];
+  const ko = name.replace(/\([^)]*\)/g, ''), code = (name.match(/\(([^)]*)\)/) || [])[1] || '';
+  return (STORY_CATS.find(([, k]) => k.test(ko)) || STORY_CATS.find(([, , c]) => c && c.test(code)) || ['기타'])[0];
+};
+// 카드를 누르면 사이트 안 팝업(사진·요약·견적 문의)으로 — 전체 본문은 블로그에서 (main.js)
+const storyCards = (a) => `<div class="bf">${a.map((p) => `<a href="${esc(p.url)}" target="_blank" rel="noopener" data-story data-cat="${esc(storyCat(p.title))}"${p.excerpt ? ` data-ex="${esc(p.excerpt)}"` : ''} data-imgs="${esc([p.image, ...list(p.more)].filter(Boolean).join('|'))}"${p.date ? ` data-date="${esc(p.date)}"` : ''}><span class="ph">${p.image ? img(p.image, p.title) : ''}</span><b>${esc(p.title)}</b></a>`).join('')}</div>`;
+const storyFilter = (a) => {
+  const n = {}; a.forEach((p) => { const c = storyCat(p.title); n[c] = (n[c] || 0) + 1; });
+  const cats = [...STORY_CATS.map((c) => c[0]), '기타'].filter((c) => n[c]);
+  return `<div class="sf"><div class="filters" id="sfCats" role="group" aria-label="부속 분류">${['전체', ...cats].map((c, i) => `<button type="button" aria-pressed="${i === 0}" data-c="${esc(c)}">${esc(c)} <span>${c === '전체' ? a.length : n[c]}</span></button>`).join('')}</div><input id="sfQ" type="search" placeholder="부속 이름 · 코드 검색 (예: 곡관, DV)" aria-label="주문제작 사례 검색"></div><p class="note" id="sfNone" hidden>찾는 사례가 없습니다. 비슷한 형태도 제작할 수 있으니 문의해 주세요.</p>`;
+};
 
 // 카카오톡 채널 1:1 채팅 (문의 버튼)
 const KAKAO = 'https://pf.kakao.com/_Irixan/chat';
@@ -487,7 +500,7 @@ add('/projects/stories/', {
   desc: '중앙연도 주문제작 사례 — 규격품으로 맞지 않는 연도·덕트·부속을 도면과 현장 조건에 맞춰 제작한 실제 사례입니다.',
   title: '주문제작', section: 'product', image: SB,
   body: subPage({ en: 'Products', title: '주문제작', banner: SB, section: 'product', current: '/projects/stories/', body:
-    `<div style="padding-block:clamp(56px,7vw,96px)"><p class="bf-lead">규격품으로 맞지 않는 형태도 도면이나 스케치에 맞춰 제작합니다. 지금까지 주문제작한 연도와 부속을 소개합니다. 사진을 누르면 블로그 글로 이동합니다.</p>${syncBar}${stories.length ? storyCards(stories) : '<p class="bf-lead">주문제작 사례를 준비 중입니다.</p>'}${kakaoBox}<p class="bf-more"><a class="arrow" href="${esc(BLOG_URL)}" target="_blank" rel="noopener">블로그에서 더 보기</a></p></div>` }),
+    `<div style="padding-block:clamp(56px,7vw,96px)"><p class="bf-lead">규격품으로 맞지 않는 형태도 도면이나 스케치에 맞춰 제작합니다. 지금까지 주문제작한 연도와 부속을 소개합니다. 사진을 누르면 자세히 볼 수 있습니다.</p>${syncBar}${stories.length ? storyFilter(stories) + storyCards(stories) : '<p class="bf-lead">주문제작 사례를 준비 중입니다.</p>'}${kakaoBox}<p class="bf-more"><a class="arrow" href="${esc(BLOG_URL)}" target="_blank" rel="noopener">블로그에서 더 보기</a></p></div>` }),
 });
 // 시공 협력사: 대표 실적은 idc_partner와 items의 시공사 이름으로 자동 연결 ((주)·㈜·주식회사·공백 무시)
 {

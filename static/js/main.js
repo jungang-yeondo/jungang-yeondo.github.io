@@ -97,12 +97,12 @@
 (function(){
   var cards=document.querySelectorAll('.bf a[data-story]');if(!cards.length)return;
   var m=document.createElement('div');m.className='sm';m.hidden=true;m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');
-  m.innerHTML='<div class="sm-box"><button class="sm-x" type="button" aria-label="닫기">×</button><div class="sm-ph"><img alt=""><div class="sm-th"></div></div><div class="sm-tx"><span class="sm-c"></span><h3></h3><p></p><div class="sm-btn"><a class="sm-q" href="/support/contact/">이 형태로 견적 문의</a><a class="sm-k" href="https://pf.kakao.com/_Irixan/chat" target="_blank" rel="noopener">카카오톡 문의</a><a class="sm-b" target="_blank" rel="noopener">블로그에서 전체 보기 →</a></div></div></div>';
+  m.innerHTML='<div class="sm-box"><button class="sm-x" type="button" aria-label="닫기">×</button><div class="sm-ph"><img alt=""><div class="sm-th"></div></div><div class="sm-tx"><span class="sm-c"></span><h3></h3><p></p><div class="sm-btn"><a class="sm-b" target="_blank" rel="noopener">블로그에서 전체 보기 →</a></div></div></div>';
   document.body.appendChild(m);
   var im=m.querySelector('.sm-ph img'),th=m.querySelector('.sm-th'),last=null;
   function close(){m.hidden=true;document.documentElement.style.overflow='';if(last&&last.focus)last.focus();}
   function open(a){last=a;var imgs=(a.dataset.imgs||'').split('|').filter(Boolean);im.src=imgs[0]||'';im.alt=a.querySelector('b').textContent;th.innerHTML='';if(imgs.length>1)imgs.forEach(function(s,i){var t=new Image();t.src=s;t.alt='';if(!i)t.className='on';t.onclick=function(){im.src=s;th.querySelectorAll('img').forEach(function(x){x.className=x===t?'on':''})};th.appendChild(t);});
-    m.querySelector('.sm-c').textContent=(a.dataset.cat||'')+(a.dataset.date?' · '+a.dataset.date.replace(/-/g,'. '):'');m.querySelector('h3').textContent=a.querySelector('b').textContent;var p=m.querySelector('.sm-tx p');p.textContent=a.dataset.ex?a.dataset.ex+(a.dataset.ex.length>=200?'…':''):'';p.hidden=!a.dataset.ex;m.querySelector('.sm-b').href=a.href;
+    m.querySelector('.sm-c').textContent=(a.dataset.cat||'')+(a.dataset.date?' · '+a.dataset.date.replace(/-/g,'. '):'');m.querySelector('h3').textContent=a.querySelector('b').textContent;var p=m.querySelector('.sm-tx p');var ex=(a.dataset.ex||'').split(/\(주\)중앙연도\s*\|/)[0].trim();p.textContent=ex?ex+(a.dataset.ex.length>=200&&ex.length===a.dataset.ex.length?'…':''):'';p.hidden=!ex;m.querySelector('.sm-b').href=a.href;
     m.hidden=false;document.documentElement.style.overflow='hidden';m.querySelector('.sm-x').focus();}
   [].forEach.call(cards,function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();open(a);});});
   m.querySelector('.sm-x').onclick=close;m.addEventListener('click',function(e){if(e.target===m)close();});document.addEventListener('keydown',function(e){if(!m.hidden&&e.key==='Escape')close();});

@@ -45,7 +45,7 @@ const ADDR_EN = '65, Jeonggeum-ro 238beon-gil, Gasan-myeon, Pocheon-si, Gyeonggi
 const stories = list(feed.posts).filter((p) => p && p.url && p.title);
 const BLOG_URL = feed.blog || 'https://blog.naver.com/jungangyeondo';
 // 주문제작 분류: 제목의 한글 이름으로 먼저, 없으면 괄호 안 코드로 (블로그 제목 규칙 '한글 이름 (코드) – 특징')
-const STORY_CATS = [['곡관', /곡관/, /\bEL/], ['합류관', /합류/, /\b(MT|NT|SR)\b/], ['댐퍼', /댐퍼/, /\bDV\b/], ['후드', /후드/, null], ['삿갓', /삿갓/, /\b(SK|EC)\b/], ['연결관 · 플랜지', /오발|타원|주름관|직관|플랜지|연결/, /\b(FD|BJ|CF)\b/]];
+const STORY_CATS = [['곡관', /곡관/, /\bEL/], ['합류관', /합류/, /\b(MT|NT|SR)\b/], ['댐퍼', /댐퍼/, /\bDV\b/], ['후드', /후드/, null], ['삿갓', /삿갓/, /\b(SK|EC)\b/], ['연결관 · 플랜지', /오발|타원|주름관|직관|플랜지|연결/, /\b(FD|BJ|CF)\b/], ['린넨슈트', /린넨|리넨|슈트/, null]];
 const storyCat = (t) => {
   const name = String(t || '').split(/\s[–-]\s/)[0];
   const ko = name.replace(/\([^)]*\)/g, ''), code = (name.match(/\(([^)]*)\)/) || [])[1] || '';

@@ -792,6 +792,8 @@ function render() {
   const today = new Date().toISOString().slice(0, 10);
   const urls = pages.filter((p) => !p.url.endsWith('.html') && !p.url.includes('thanks')).map((p) => `<url><loc>${baseUrl}${p.url}</loc><lastmod>${today}</lastmod></url>`).join('');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
+  // 블로그 연동 목록을 사이트에도 올려 둠 → 다음 배포 때 blogfeed.js가 예전 글을 이어 받음
+  fs.writeFileSync(path.join(OUT, 'blogfeed.json'), JSON.stringify({ updated: feed.updated, posts: list(feed.posts) }));
   fs.writeFileSync(path.join(OUT, 'robots.txt'), PRIVATE ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${baseUrl}/sitemap.xml\n\n#DaumWebMasterTool:dd4ca0252c5582d77a4e4acd666a91b40ad9e5231877e2c559745a8f290baf75:upewRfgI5y6IkdBZlCoHBQ==\n`);
   console.log(`built ${pages.length} pages → _site/`);
 }

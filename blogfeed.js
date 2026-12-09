@@ -1,7 +1,7 @@
 // 네이버 블로그 '제작 실적' 글 자동 가져오기 (배포할 때 GitHub Actions가 build.js 전에 실행)
 // 블로그 RSS에서 해당 카테고리 글의 제목·날짜·대표 사진·요약(팝업용)을 읽어 content/blogfeed.json 을 만들고,
 // 대표 사진은 줄여서 static/uploads/blog/ 에 저장합니다.
-// 블로그를 못 읽거나 오류가 나면 아무것도 바꾸지 않습니다 (홈페이지는 기존 목록 그대로 빌드).
+// 한 번 가져온 글은 계속 남깁니다 (지난 목록·사진은 공개된 홈페이지에서 다시 받아 옴). 블로그를 못 읽으면 지난 목록 그대로.
 const fs = require('fs');
 const path = require('path');
 let sharp = null;
@@ -44,12 +44,29 @@ async function bestImage(src) {
   return best && best.buf;
 }
 
+// 지난번 배포 때 홈페이지에 올라간 목록 (배포는 매번 새로 만들어서, 예전 글은 공개된 사이트에서 다시 받아 옴)
+const SITE = 'https://jungangyeondo.co.kr';
+let prevUpdated = '';
+async function previous() {
+  for (let k = 0; k < 3; k++) { // 잠깐 안 열리면 다시 시도 (예전 글이 빠지지 않게)
+    try { const r = await get(`${SITE}/blogfeed.json?t=${Date.now()}`); const j = await r.json(); if (Array.isArray(j.posts)) { prevUpdated = j.updated || ''; return j.posts; } } catch (e) { await new Promise((r) => setTimeout(r, 3000)); }
+  }
+  try { return JSON.parse(fs.readFileSync(OUT, 'utf8')).posts || []; } catch (e) { return []; }
+}
+// 예전 글의 사진도 사이트에서 다시 받아 둠 (없으면 그 사진만 빠짐)
+async function keepImage(u) {
+  if (!u || !/^\/uploads\/blog\//.test(u)) return false;
+  const file = path.join(__dirname, 'static', u);
+  if (fs.existsSync(file)) return true;
+  try { const r = await get(SITE + u); fs.writeFileSync(file, Buffer.from(await r.arrayBuffer())); return true; } catch (e) { return false; }
+}
+
 (async () => {
-  let xml;
-  try { xml = await (await get(RSS)).text(); } catch (e) { console.log('blogfeed: 블로그 RSS를 못 읽음 — 기존 목록 유지', e.message); return; }
-  const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]);
-  if (!items.length) { console.log('blogfeed: 글 없음 — 기존 목록 유지'); return; }
   fs.mkdirSync(IMG_DIR, { recursive: true });
+  const old = await previous();
+  let items = [];
+  try { const xml = await (await get(RSS)).text(); items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1]); } catch (e) { console.log('blogfeed: 블로그 RSS를 못 읽음 — 지난 목록만 사용', e.message); }
+  if (!items.length && !old.length) { console.log('blogfeed: 글 없음 — 기존 목록 유지'); return; }
   const posts = [];
   for (const it of items) {
     if (tag(it, 'category').replace(/\s/g, '') !== CATEGORY.replace(/\s/g, '')) continue;
@@ -94,6 +111,18 @@ async function bestImage(src) {
     posts.push({ id, title: tag(it, 'title'), date, url: `https://blog.naver.com/${BLOG}/${id}`, image, more, excerpt });
     if (posts.length >= MAX) break;
   }
-  fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), blog: `https://blog.naver.com/${BLOG}`, posts }, null, 2));
-  console.log(`blogfeed: '${CATEGORY}' 글 ${posts.length}개`);
+  // 예전에 가져온 글은 계속 남김: 블로그 최근 글 목록(RSS)에서 밀려난 '제작 실적' 글도 홈페이지에서 빠지지 않게
+  // (최근 글은 새로 읽은 내용으로 덮어씀 · 예전 글을 블로그에서 지우거나 고치면 content/blogfeed.json 대신 이 목록에서 직접 정리 요청)
+  const seen = new Set(posts.map((p) => p.id));
+  const kept = [];
+  for (const p of old) {
+    if (!p || !p.id || seen.has(p.id)) continue;
+    if (p.image && !(await keepImage(p.image))) p.image = '';
+    const more = [];
+    for (const u of p.more || []) if (await keepImage(u)) more.push(u);
+    kept.push({ ...p, more });
+  }
+  const all = [...posts, ...kept].sort((x, y) => String(y.date || '').localeCompare(String(x.date || '')) || String(y.id).localeCompare(String(x.id)));
+  fs.writeFileSync(OUT, JSON.stringify({ updated: items.length || !prevUpdated ? new Date().toISOString() : prevUpdated, blog: `https://blog.naver.com/${BLOG}`, posts: all }, null, 2));
+  console.log(`blogfeed: '${CATEGORY}' 새로 읽은 글 ${posts.length}개 · 예전 글 ${kept.length}개 · 전체 ${all.length}개`);
 })().catch((e) => console.log('blogfeed: 오류 — 기존 목록 유지', e.message));

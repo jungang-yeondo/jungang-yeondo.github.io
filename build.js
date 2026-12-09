@@ -49,12 +49,17 @@ const STORY_CATS = [['곡관', /곡관/, /\bEL/], ['합류관', /합류/, /\b(MT
 const storyCat = (t) => {
   const name = String(t || '').split(/\s[–-]\s/)[0];
   const ko = name.replace(/\([^)]*\)/g, ''), code = (name.match(/\(([^)]*)\)/) || [])[1] || '';
-  return (STORY_CATS.find(([, k]) => k.test(ko)) || STORY_CATS.find(([, , c]) => c && c.test(code)) || ['기타'])[0];
+  // 한글 이름에 걸리는 분류는 모두 (예: 'Y형 합류 곡관' → 곡관·합류관), '연결관 · 플랜지'는 다른 분류가 없을 때만
+  const LINK = '연결관 · 플랜지';
+  let hit = STORY_CATS.filter(([n, k]) => n !== LINK && k.test(ko)).map((c) => c[0]);
+  if (!hit.length) hit = STORY_CATS.filter(([n, k]) => n === LINK && k.test(ko)).map((c) => c[0]);
+  if (!hit.length) hit = [(STORY_CATS.find(([, , c]) => c && c.test(code)) || ['기타'])[0]];
+  return hit;
 };
 // 카드를 누르면 사이트 안 팝업(사진·요약·견적 문의)으로 — 전체 본문은 블로그에서 (main.js)
-const storyCards = (a) => `<div class="bf">${a.map((p) => `<a href="${esc(p.url)}" target="_blank" rel="noopener" data-story data-cat="${esc(storyCat(p.title))}"${p.excerpt ? ` data-ex="${esc(p.excerpt)}"` : ''} data-imgs="${esc([p.image, ...list(p.more)].filter(Boolean).join('|'))}"${p.date ? ` data-date="${esc(p.date)}"` : ''}><span class="ph">${p.image ? img(p.image, p.title) : ''}</span><b>${esc(p.title)}</b></a>`).join('')}</div>`;
+const storyCards = (a) => `<div class="bf">${a.map((p) => `<a href="${esc(p.url)}" target="_blank" rel="noopener" data-story data-cat="${esc(storyCat(p.title).join('|'))}"${p.excerpt ? ` data-ex="${esc(p.excerpt)}"` : ''} data-imgs="${esc([p.image, ...list(p.more)].filter(Boolean).join('|'))}"${p.date ? ` data-date="${esc(p.date)}"` : ''}><span class="ph">${p.image ? img(p.image, p.title) : ''}</span><b>${esc(p.title)}</b></a>`).join('')}</div>`;
 const storyFilter = (a) => {
-  const n = {}; a.forEach((p) => { const c = storyCat(p.title); n[c] = (n[c] || 0) + 1; });
+  const n = {}; a.forEach((p) => storyCat(p.title).forEach((c) => { n[c] = (n[c] || 0) + 1; }));
   const cats = [...STORY_CATS.map((c) => c[0]), '기타'].filter((c) => n[c]);
   return `<div class="sf"><div class="filters" id="sfCats" role="group" aria-label="부속 분류">${['전체', ...cats].map((c, i) => `<button type="button" aria-pressed="${i === 0}" data-c="${esc(c)}">${esc(c)} <span>${c === '전체' ? a.length : n[c]}</span></button>`).join('')}</div><input id="sfQ" type="search" placeholder="부속 이름 · 코드 검색 (예: 곡관, DV)" aria-label="주문제작 사례 검색"></div><p class="note" id="sfNone" hidden>찾는 사례가 없습니다. 비슷한 형태도 제작할 수 있으니 문의해 주세요.</p>`;
 };

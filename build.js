@@ -310,7 +310,7 @@ const LPF_SVG = `<svg viewBox="0 0 760 300" role="img" aria-label="LPF 이음부
 
 ${stories.length ? `<section class="sec" style="padding-top:0"><div class="wrap">
   <div class="headrow"><div><div class="label">Custom Fabrication</div><h2 class="h2">도면대로 만든 주문제작 사례</h2></div><a class="arrow" href="/projects/stories/" style="margin-top:0">주문제작 사례 전체</a></div>
-  ${storyCards(stories.slice(0, 4))}
+  <div class="bfs" data-bfs>${storyCards(stories)}</div>
 </div></section>
 
 ` : ''}<section class="sec tint"><div class="wrap">

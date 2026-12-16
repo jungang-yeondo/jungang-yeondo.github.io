@@ -778,3 +778,11 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .sm-btn .sm-b{font-weight:500;color:var(--muted)}
 .sm-x{position:absolute;top:6px;right:8px;z-index:2;background:none;border:0;color:var(--ink);font-size:34px;line-height:1;padding:6px 10px;cursor:pointer}
 @media (max-width:760px){.sm{padding:0;align-items:stretch}.sm-box{grid-template-columns:1fr;max-height:100dvh;height:100%;border:0}.sm-ph>img{max-height:52vh}.sm-x{color:#fff;text-shadow:0 1px 4px #000}}
+
+/* 메인 주문제작: 자동으로 천천히 흐르는 슬라이드 (손가락으로 넘겨도 됨) */
+.headrow+.bfs{margin-top:28px}
+.bfs{--g:clamp(14px,2vw,24px);container-type:inline-size;-webkit-mask-image:linear-gradient(90deg,transparent,#000 2.5%,#000 97.5%,transparent);mask-image:linear-gradient(90deg,transparent,#000 2.5%,#000 97.5%,transparent);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scroll-behavior:auto}
+.bfs::-webkit-scrollbar{display:none}
+.bfs .bf{display:flex;gap:var(--g);width:max-content}
+.bfs .bf>a{flex:0 0 calc((100cqw - var(--g) * 3) / 4)}
+@media (max-width:860px){.bfs .bf>a{flex-basis:calc((100cqw - var(--g)) / 1.6)}}

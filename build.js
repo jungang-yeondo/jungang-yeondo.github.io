@@ -48,8 +48,8 @@ const BLOG_URL = feed.blog || 'https://blog.naver.com/jungangyeondo';
 const STORY_CATS = [['곡관', /곡관/, /\bEL/], ['합류관', /합류/, /\b(MT|NT|SR)\b/], ['댐퍼', /댐퍼/, /\bDV\b/], ['후드', /후드/, null], ['삿갓', /삿갓/, /\b(SK|EC)\b/], ['연결관 · 플랜지', /오발|타원|주름관|직관|플랜지|연결/, /\b(FD|BJ|CF)\b/], ['린넨슈트', /린넨|리넨|슈트/, null]];
 const storyCat = (t) => {
   const name = String(t || '').split(/\s[–-]\s/)[0];
-  const ko = name.replace(/\([^)]*\)/g, ''), code = (name.match(/\(([^)]*)\)/) || [])[1] || '';
-  // 한글 이름에 걸리는 분류는 모두 (예: 'Y형 합류 곡관' → 곡관·합류관), '연결관 · 플랜지'는 다른 분류가 없을 때만
+  const ko = name.replace(/[()]/g, ' '), code = (name.match(/\(([^)]*)\)/) || [])[1] || '';
+  // 괄호 안 한글(예: '삿갓 대용')도 이름으로 봄 · 한글 이름에 걸리는 분류는 모두 (예: 'Y형 합류 곡관' → 곡관·합류관), '연결관 · 플랜지'는 다른 분류가 없을 때만
   const LINK = '연결관 · 플랜지';
   let hit = STORY_CATS.filter(([n, k]) => n !== LINK && k.test(ko)).map((c) => c[0]);
   if (!hit.length) hit = STORY_CATS.filter(([n, k]) => n === LINK && k.test(ko)).map((c) => c[0]);

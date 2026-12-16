@@ -93,6 +93,23 @@
   box.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.c;box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw();});});
   q.addEventListener('input',draw);
 })();
+// 메인 주문제작 슬라이드: 가만히 두면 왼쪽으로 천천히 흘러 전체를 다 보여줌. 마우스를 올리거나 손가락으로 만지면 멈춤
+(function(){
+  var s=document.querySelector('[data-bfs]'),t=s&&s.querySelector('.bf');if(!t||t.children.length<2)return;
+  var orig=[].slice.call(t.children);orig.forEach(function(a){var c=a.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;t.appendChild(c);});
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var pos=0,hold=0,hover=false,seen=false,last=0,SP=45;
+  function half(){return orig[orig.length-1].offsetLeft+orig[orig.length-1].offsetWidth-orig[0].offsetLeft+parseFloat(getComputedStyle(t).columnGap||0);}
+  s.addEventListener('mouseenter',function(){hover=true});s.addEventListener('mouseleave',function(){hover=false});
+  ['touchstart','pointerdown','wheel'].forEach(function(e){s.addEventListener(e,function(){hold=Date.now()+3000;},{passive:true});});
+  s.addEventListener('touchend',function(){hold=Date.now()+2500;},{passive:true});
+  s.addEventListener('focusin',function(){hold=Date.now()+5000;});
+  s.addEventListener('scroll',function(){if(Math.abs(s.scrollLeft-Math.round(pos))>2){pos=s.scrollLeft;}var h=half();if(pos>=h){pos-=h;s.scrollLeft=pos;}else if(pos<=0&&Date.now()<hold){pos+=h;s.scrollLeft=pos;}},{passive:true});
+  new IntersectionObserver(function(es){seen=es[0].isIntersecting;}).observe(s);
+  (function step(now){requestAnimationFrame(step);var dt=last?Math.min(0.05,(now-last)/1000):0;last=now;
+    if(!seen||hover||Date.now()<hold||document.documentElement.style.overflow==='hidden'||document.hidden)return;
+    pos+=SP*dt;var h=half();if(pos>=h)pos-=h;s.scrollLeft=pos;})(0);
+})();
 // 주문제작 카드: 누르면 사이트 안 팝업 (사진 · 요약 · 견적 문의), 전체 글은 '블로그에서 전체 보기'
 (function(){
   var cards=document.querySelectorAll('.bf a[data-story]');if(!cards.length)return;

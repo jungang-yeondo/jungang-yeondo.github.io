@@ -53,8 +53,10 @@ const storyCat = (t) => {
   const LINK = '연결관 · 플랜지';
   let hit = STORY_CATS.filter(([n, k]) => n !== LINK && k.test(ko)).map((c) => c[0]);
   if (!hit.length) hit = STORY_CATS.filter(([n, k]) => n === LINK && k.test(ko)).map((c) => c[0]);
-  if (!hit.length) hit = [(STORY_CATS.find(([, , c]) => c && c.test(code)) || ['기타'])[0]];
-  return hit;
+  // 코드에 걸리는 분류도 함께 (예: 'MT+FD' → 합류관 · 연결관 · 플랜지)
+  STORY_CATS.forEach(([n, , c]) => { if (c && c.test(code) && !hit.includes(n)) hit.push(n); });
+  if (!hit.length) return ['기타'];
+  return STORY_CATS.map((c) => c[0]).filter((n) => hit.includes(n));
 };
 // 카드를 누르면 사이트 안 팝업(사진·요약·견적 문의)으로 — 전체 본문은 블로그에서 (main.js)
 const storyCards = (a) => `<div class="bf">${a.map((p) => `<a href="${esc(p.url)}" target="_blank" rel="noopener" data-story data-cat="${esc(storyCat(p.title).join('|'))}"${p.excerpt ? ` data-ex="${esc(p.excerpt)}"` : ''} data-imgs="${esc([p.image, ...list(p.more)].filter(Boolean).join('|'))}"${p.date ? ` data-date="${esc(p.date)}"` : ''}><span class="ph">${p.image ? img(p.image, p.title) : ''}</span><b>${esc(p.title)}</b></a>`).join('')}</div>`;

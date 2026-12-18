@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" viewBox="0 0 480 340" role="img" aria-label="신축 팽창으로 플랜지가 휘어도 누설 차단"><defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#1d2b36"/></marker>
+ <marker id="ahp" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#e0187a"/></marker>
+ <filter id="sh" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-opacity=".18"/></filter>
+</defs>
+ <rect width="480" height="340" fill="#f6f5f2"/>
+ <rect width="480" height="70" fill="#eaf3f8"/>
+ <text x="14" y="22" font-size="13" font-weight="600" fill="#4d6474">연도 안쪽</text>
+ <text x="14" y="326" font-size="13" font-weight="600" fill="#8a949c">연도 바깥쪽</text>
+ <path d="M150 71 Q166 80 172 104 L222 262 Q240 300 258 262 L308 104 Q314 80 330 71 Z" fill="#5f666d"/>
+ <rect x="236" y="60" width="8" height="66" fill="#eaf3f8"/>
+ <path d="M108 88 L150 88 Q166 88 172 106 L222 262 Q240 300 258 262 L308 106 Q314 88 330 88 L372 88" fill="none" stroke="#1d2b36" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/><path d="M108 88 L150 88 Q166 88 172 106 L222 262 Q240 300 258 262 L308 106 Q314 88 330 88 L372 88" fill="none" stroke="#c8d0d6" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+ <ellipse cx="240" cy="150" rx="25" ry="25" fill="#e03a3a"/>
+ <ellipse cx="233" cy="142" rx="8" ry="6" fill="#fff" opacity=".35"/>
+ <path d="M14 48 Q120 58 222 70 Q232 70 232 80 L232 121 A30 30 0 0 0 232 179 L232 252" fill="none" stroke="#1d2b36" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 48 Q120 58 222 70 Q232 70 232 80 L232 121 A30 30 0 0 0 232 179 L232 252" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M466 48 Q360 58 258 70 Q248 70 248 80 L248 121 A30 30 0 0 1 248 179 L248 252" fill="none" stroke="#1d2b36" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/><path d="M466 48 Q360 58 258 70 Q248 70 248 80 L248 121 A30 30 0 0 1 248 179 L248 252" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M180 30 L100 30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/><path d="M180 30 L100 30" fill="none" stroke="#e0187a" stroke-width="8" stroke-linecap="round" marker-end="url(#ahp)"/><path d="M300 30 L380 30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/><path d="M300 30 L380 30" fill="none" stroke="#e0187a" stroke-width="8" stroke-linecap="round" marker-end="url(#ahp)"/>
+ <text x="240" y="31" text-anchor="middle" font-size="15" font-weight="800" fill="#c2125f" dy="4">열 신축·팽창</text>
+ <path d="M14 70 L222 70 M258 70 L466 70" stroke="#4d6474" stroke-width="1.5" stroke-dasharray="5 5"/>
+ <text x="20" y="90" font-size="12" font-weight="600" fill="#4d6474">원래 위치</text>
+ <ellipse cx="240" cy="150" rx="36" ry="36" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+ <line x1="272" y1="170" x2="318" y2="206" stroke="#1d2b36" stroke-width="1.5"/>
+ <g filter="url(#sh)"><rect x="300" y="197" width="166" height="42" rx="8" fill="#fff"/></g><text x="309" y="214" font-size="15" font-weight="800" fill="#1d2b36">플랜지가 휘어도</text><text x="309" y="231" font-size="13" fill="#4d5b66">홈과 패킹이 계속 막음</text>
+</svg>

@@ -115,7 +115,7 @@ function layout({ title, desc, url, section, body, image, en }) {
 <html lang="${en ? 'en' : 'ko'}">
 <head>
 <meta charset="utf-8">
-${PRIVATE ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+${PRIVATE || /\/thanks\/$/.test(url || '') ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(d)}">
 <link rel="canonical" href="${esc(canonical)}">
@@ -137,7 +137,7 @@ ${site.google_verification ? `<meta name="google-site-verification" content="${e
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Barlow+Condensed:wght@400;500;600&family=Cinzel:wght@700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@900&text=%28%EC%A3%BC%29%EC%A4%91%EC%95%99%EC%97%B0%EB%8F%84JUNGAYEOD%20&display=swap">
 <link rel="stylesheet" href="/css/style.css">
-<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, alternateName: ['중앙연도', site.short_name, site.name_en], url: baseUrl || undefined, logo: baseUrl ? baseUrl + '/icon-192.png' : undefined, image: baseUrl && home.about_image ? baseUrl + home.about_image : undefined, description: site.seo_description, telephone: site.tel, faxNumber: site.fax, email: site.email, address: { '@type': 'PostalAddress', streetAddress: site.address, addressRegion: '경기도', addressLocality: '포천시', addressCountry: 'KR' }, foundingDate: '2013-03-13', sameAs: site.blog ? [site.blog] : undefined }).replace(/</g, '\\u003c')}</script>
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: site.name, alternateName: ['중앙연도', site.short_name, site.name_en], url: baseUrl || undefined, logo: baseUrl ? baseUrl + '/icon-192.png' : undefined, image: baseUrl && home.about_image ? baseUrl + home.about_image : undefined, telephone: site.tel, faxNumber: site.fax, email: site.email, address: { '@type': 'PostalAddress', streetAddress: site.address, addressRegion: '경기도', addressLocality: '포천시', addressCountry: 'KR' }, foundingDate: '2008', legalName: site.name, description: site.seo_description + ' 2008년 중앙스택으로 창업해 2013년 (주)중앙연도로 법인 전환했습니다.', sameAs: site.blog ? [site.blog] : undefined }).replace(/</g, '\\u003c')}</script>
 </head>
 <body class="over">
 <header class="top" id="top">
@@ -191,10 +191,11 @@ ${site.naver_analytics ? `<script>(function(){var k='jy_notrack',q=location.sear
 // 인증·특허 상단: 증서 사진이 왼쪽으로 끝없이 흘러가는 띠 (banner에 CMQ를 넣으면 사진 대신 이걸 표시)
 const CMQ = '#cert-marquee';
 const certMq = () => {
-  const L = list(proj.patents).map((p) => `/uploads/cert/cert-${p.number}-s.jpg`).filter(hasFile);
-  const lpf = L.filter((u) => /10-1648312|40-2227790/.test(u)), rest = L.filter((u) => !lpf.includes(u));
-  const items = [...lpf, ...rest].map((u) => `<img src="${esc(u)}" alt="" width="480" height="679" decoding="async">`).join('');
-  return `<style>.subvis .cmq{position:absolute;inset:0;display:flex;align-items:center;overflow:hidden}.subvis .cmq-t{display:flex;width:max-content;animation:cmq 55s linear infinite}.subvis .cmq img{position:static;inset:auto;width:auto;height:clamp(210px,30vw,360px);aspect-ratio:480/679;object-fit:cover;opacity:.62;animation:none;margin-right:clamp(14px,1.6vw,24px);background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45)}@keyframes cmq{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.subvis .cmq-t{animation:none}}</style><div class="cmq" aria-hidden="true"><div class="cmq-t">${items}${items}${items}${items}</div></div>`;
+  const L = list(proj.patents).map((p) => ({ u: `/uploads/cert/cert-${p.number}-s.jpg`, a: `${p.type} 제${p.number}호 · ${p.title}` })).filter((p) => hasFile(p.u));
+  const lpf = L.filter((p) => /10-1648312|40-2227790/.test(p.u)), rest = L.filter((p) => !lpf.includes(p));
+  const row = (alt) => [...lpf, ...rest].map((p) => `<img src="${esc(p.u)}" alt="${alt ? esc(p.a) : ''}" width="480" height="679" decoding="async">`).join('');
+  const items = row(false), first = row(true);
+  return `<style>.subvis .cmq{position:absolute;inset:0;display:flex;align-items:center;overflow:hidden}.subvis .cmq-t{display:flex;width:max-content;animation:cmq 55s linear infinite}.subvis .cmq img{position:static;inset:auto;width:auto;height:clamp(210px,30vw,360px);aspect-ratio:480/679;object-fit:cover;opacity:.62;animation:none;margin-right:clamp(14px,1.6vw,24px);background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45)}@keyframes cmq{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.subvis .cmq-t{animation:none}}</style><div class="cmq"><div class="cmq-t">${first}<span aria-hidden="true" style="display:contents">${items}${items}${items}</span></div></div>`;
 };
 function subPage({ en, title, banner, section, current, body }) {
   const nav = NAV.find((n) => n.key === section);
@@ -798,7 +799,7 @@ function render() {
   for (const p of pages) {
     const file = p.url.endsWith('.html') ? path.join(OUT, p.url) : path.join(OUT, p.url, 'index.html');
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, imgFix(yrs(p.html)).replace(/(src|href|poster|data-anim|data-m|data-pm|data-am)="(\/(?:uploads|css|js)\/[^"?]+)"/g, (m, a, s) => a + '="' + s + '?v=' + ver(unesc(s)) + '"'));
+    fs.writeFileSync(file, imgFix(yrs(p.html)).replace(/([^\s])<br>/g, '$1 <br>').replace(/(src|href|poster|data-anim|data-m|data-pm|data-am)="(\/(?:uploads|css|js)\/[^"?]+)"/g, (m, a, s) => a + '="' + s + '?v=' + ver(unesc(s)) + '"'));
   }
   const today = new Date().toISOString().slice(0, 10);
   const urls = pages.filter((p) => !p.url.endsWith('.html') && !p.url.includes('thanks')).map((p) => `<url><loc>${baseUrl}${p.url}</loc><lastmod>${today}</lastmod></url>`).join('');

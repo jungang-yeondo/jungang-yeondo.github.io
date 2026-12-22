@@ -365,17 +365,17 @@
     {
       "name": "밀양구치소",
       "category": "정부·공공기관",
-      "contractor": "명성엔지니어링"
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "창원병무청",
       "category": "정부·공공기관",
-      "contractor": "명성엔지니어링"
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "국립외교원",
       "category": "정부·공공기관",
-      "contractor": "명성엔지니어링"
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "종로경찰서",
@@ -386,6 +386,81 @@
       "name": "울산 소각장",
       "category": "정부·공공기관",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "남해군청",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "정읍 교육지원청",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "한국 전파진흥원",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "방배 경찰서",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "대전 경찰청",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "영종도 야생동물검역시행장",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "한국은행 대전본부",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "대전 정부청사",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "군산교도소",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "아산 캠코연수원",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "오송 질병관리센터",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "태안 경찰서",
+      "category": "정부·공공기관",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "대전 특허법원",
+      "category": "정부·공공기관",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "안성 소각장",
+      "category": "정부·공공기관",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "대구 성서소각장",
+      "category": "정부·공공기관",
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "동두천 미군부대",
@@ -401,6 +476,76 @@
       "name": "오산 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
+    },
+    {
+      "name": "해군호텔",
+      "category": "군사",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "논산훈련소",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "계룡대 전투수영장",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "계룡대 기상단 군악대",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "육군 제3탄약창",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "32사단 동원훈련장",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "32사단 신병교육대",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "계룡대 소방청",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "자운대 간부숙소",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "목포3함대",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "자운대 독신숙소",
+      "category": "군사",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "포항 해병대",
+      "category": "군사",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "진주 공군 교육 사령부",
+      "category": "군사",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "충주비행장",
+      "category": "군사",
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "서울아산병원",
@@ -443,6 +588,96 @@
       "contractor": "미래스택"
     },
     {
+      "name": "건양대 장례식장",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "유성 선병원",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "충남대 병원 재활센터",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "울산 산재병원",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "천안 순천향병원",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "보훈병원",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "충북대 병원",
+      "category": "의료",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "안양 치매요양병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "아산 재활병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "구미 유병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "칠곡 카톨릭병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "아산 충무병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "충남권역 재활병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "명지 부민병원",
+      "category": "의료",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "대구 바로본 병원",
+      "category": "의료",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "아산 의학관",
+      "category": "의료",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "진주 경상대병원",
+      "category": "의료",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "부산 백병원",
+      "category": "의료",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -476,6 +711,61 @@
       "name": "수원 월드컵경기장",
       "category": "문화·체육",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "과정동 국민체육센터",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "당인리 국립문화공간",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "세종 국민체육센터",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "충주 박물관",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "공주 학생수영장",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "강경 실내수영장",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "전북 학생문화회관",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "금산 반다비체육센터",
+      "category": "문화·체육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "기장 생활체육센타",
+      "category": "문화·체육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "경남 통영청소년체육센타",
+      "category": "문화·체육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "부산 시립미술관",
+      "category": "문화·체육",
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "숙명여자대학교",
@@ -513,6 +803,71 @@
       "contractor": "통일로이엔지"
     },
     {
+      "name": "대전 보건대학교",
+      "category": "교육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "혜천대학교",
+      "category": "교육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "태안 해양레저안전교육센터",
+      "category": "교육",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "그린피아서울대 약대",
+      "category": "교육",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "충북대 생활관",
+      "category": "교육",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "국학원",
+      "category": "교육",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "교육정보 연구원",
+      "category": "교육",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "수도전기공업고등학교",
+      "category": "교육",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "창원대학교",
+      "category": "교육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "진주 경상대학교",
+      "category": "교육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "울산 방어진중학교",
+      "category": "교육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "에코 8유치원",
+      "category": "교육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "부산 동래고등학교",
+      "category": "교육",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -535,7 +890,17 @@
     {
       "name": "김해공항",
       "category": "교통",
-      "contractor": "명성엔지니어링"
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "북천안 휴게소",
+      "category": "교통",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "도로공사 담양지사",
+      "category": "교통",
+      "contractor": "(주)명성엔지니어링"
     },
     {
       "name": "SK하이닉스",
@@ -545,12 +910,12 @@
     {
       "name": "삼성전자 NanoCity 온양캠퍼스",
       "category": "산업",
-      "contractor": "상우플랜"
+      "contractor": "(주)상우플랜"
     },
     {
       "name": "현대자동차 전주공장",
       "category": "산업",
-      "contractor": "상우플랜"
+      "contractor": "(주)상우플랜"
     },
     {
       "name": "도쿄 일렉트론 코리아",
@@ -580,7 +945,7 @@
     {
       "name": "롯데칠성음료 양산공장",
       "category": "산업",
-      "contractor": "상우플랜"
+      "contractor": "(주)상우플랜"
     },
     {
       "name": "사천 KAI",
@@ -608,6 +973,311 @@
       "contractor": "휘담"
     },
     {
+      "name": "한화 에어로스페이스",
+      "category": "산업",
+      "contractor": "화성산업 · (주)상우플랜"
+    },
+    {
+      "name": "김제 스마트팜 혁신밸리",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "한전 원자력",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "미원상사 익산공장",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "봉화 스마트팜",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "유한 킴벌리",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "(주)이엔워터솔루션",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "신진에너지",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "KT&G",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "(주)알루코 제3공장",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "대전타올염색(주)",
+      "category": "산업",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "하림 익산공장",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "대상 주식회사 천안공장",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "아모레퍼시픽",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "하이텍팜",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "쓰리에이츠 세종공장",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "LX하우시스",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "한국OSG갈산 1공장",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "정읍 동원 F&B",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "오케이에프엠(주)",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)맑은식품",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)우일닥트",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)도드람푸드",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)정원푸드",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "광양 알루미늄 주식회사",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "부산 대우제약",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)글로벌 그림스틸",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)신성소재",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "농심 녹산공장",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)태성 종합기계",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)비씨월드 제약",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)제닉",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)조은푸드텍",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)뉴비전프라임",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)삼영메탈",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)푸르온",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)덕산 테코피아",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "LG이노텍",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "코스맥스엔비티(주)",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)한울",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "동아 오츠카",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)화인코리아",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "아세아식품",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "(주)넥스플렉스",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "삼성 메디코스(주)",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "미원스페셜티케미칼(주)",
+      "category": "산업",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "대덕 테크비즈센터",
+      "category": "산업",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "울산 현대중공업",
+      "category": "산업",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "부산 지식산업센터",
+      "category": "산업",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "대전 테크노파크 바이오센터",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "화학 연구소",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "충남대학교 동물실험동",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "카이스트 동물실험동",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "기계 연구원",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "삼양사 연구소",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "나손사이언스 연구소",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "오창 생명공학연구원",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "표준연구소",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "기초과학 연구원",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "한국 천문 연구원",
+      "category": "연구",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "국방 과학 연구소",
+      "category": "연구",
+      "contractor": "(주)상우플랜"
+    },
+    {
       "name": "부산 롯데월드",
       "category": "상업·숙박",
       "contractor": "(주)중앙이엔지"
@@ -615,12 +1285,12 @@
     {
       "name": "서울 신라호텔 면세점",
       "category": "상업·숙박",
-      "contractor": "상우플랜"
+      "contractor": "(주)상우플랜"
     },
     {
       "name": "대전 롯데백화점",
       "category": "상업·숙박",
-      "contractor": "상우플랜"
+      "contractor": "(주)상우플랜"
     },
     {
       "name": "KTX스테이 속초",
@@ -646,6 +1316,71 @@
       "name": "코스트코",
       "category": "상업·숙박",
       "contractor": "휘담"
+    },
+    {
+      "name": "태안 만리포",
+      "category": "상업·숙박",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "한국공인 회계사회",
+      "category": "상업·숙박",
+      "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "계룡어린이집",
+      "category": "주거·복지",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "대전 삼성어린이집",
+      "category": "주거·복지",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "관저동 신선아파트",
+      "category": "주거·복지",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "청주 복대자이더스카이 아파트",
+      "category": "주거·복지",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "청주 새원아파트",
+      "category": "주거·복지",
+      "contractor": "화성산업"
+    },
+    {
+      "name": "해운대 시니어타운",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "울산 영락원",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "진해 종합사회복지관",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "공주 옥룡 주공 1단지 아파트",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "보령 명천 주공2단지아파트",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "통영 힐스테이트",
+      "category": "주거·복지",
+      "contractor": "(주)명성엔지니어링"
     }
   ],
   "gallery": [

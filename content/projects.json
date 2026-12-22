@@ -1033,6 +1033,26 @@
       "contractor": "한신테크"
     },
     {
+      "name": "신한은행 연수원",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "울산 중앙초등학교",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "학성초등학교",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "한국외대 교수회관",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -1508,6 +1528,11 @@
       "contractor": "한신테크"
     },
     {
+      "name": "상암돔 삼성SDS",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -1691,6 +1716,11 @@
       "name": "샹제리제센터빌딩",
       "category": "상업·숙박",
       "contractor": "한신테크"
+    },
+    {
+      "name": "코스트코 해운대점",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
     },
     {
       "name": "계룡어린이집",

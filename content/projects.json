@@ -463,6 +463,26 @@
       "contractor": "(주)명성엔지니어링"
     },
     {
+      "name": "익산 하수처리장",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "청주시 청사",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "춘천 지방법원",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "원주 건강보험공단",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
       "name": "동두천 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
@@ -546,6 +566,11 @@
       "name": "충주비행장",
       "category": "군사",
       "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "용산 간부숙소",
+      "category": "군사",
+      "contractor": "미래스택"
     },
     {
       "name": "서울아산병원",
@@ -678,6 +703,16 @@
       "contractor": "(주)명성엔지니어링"
     },
     {
+      "name": "마포 어린이재활병원",
+      "category": "의료",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "수원 향교로 재활병원",
+      "category": "의료",
+      "contractor": "미래스택"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -766,6 +801,31 @@
       "name": "부산 시립미술관",
       "category": "문화·체육",
       "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "구수산 스포츠센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "포항 상생근린공원 체육센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "서초 예술의전당",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "서울 구로남교회",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "포항 해도동 근생체육센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
     },
     {
       "name": "숙명여자대학교",
@@ -868,6 +928,26 @@
       "contractor": "(주)명성엔지니어링"
     },
     {
+      "name": "용인 SK아카데미 행복관",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "인천 경인여대 기숙사",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "아주대 기숙사",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "음성 동성초등학교",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -901,6 +981,21 @@
       "name": "도로공사 담양지사",
       "category": "교통",
       "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "대구 기관차 정비소",
+      "category": "교통",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "동부선 도시철도 민간투자사업",
+      "category": "교통",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "서초 기아자동차 주차복합건물",
+      "category": "교통",
+      "contractor": "미래스택"
     },
     {
       "name": "SK하이닉스",
@@ -1218,6 +1313,56 @@
       "contractor": "(주)명성엔지니어링"
     },
     {
+      "name": "시흥 대덕전자",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "정암산업(주)",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "천안 ICBIO",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "충주 천보신소재",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "원주 대원클리닝",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "방이동 한미약품 본사",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "DK에너지솔루션",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "여수 넥스워터(주)",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "탑스타건설",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "김포 화학공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -1278,6 +1423,11 @@
       "contractor": "(주)상우플랜"
     },
     {
+      "name": "광주 광기술원",
+      "category": "연구",
+      "contractor": "미래스택"
+    },
+    {
       "name": "부산 롯데월드",
       "category": "상업·숙박",
       "contractor": "(주)중앙이엔지"
@@ -1326,6 +1476,26 @@
       "name": "한국공인 회계사회",
       "category": "상업·숙박",
       "contractor": "(주)상우플랜"
+    },
+    {
+      "name": "영월 더 한옥 헤리티지 하우스",
+      "category": "상업·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "키움 파이낸스스퀘어",
+      "category": "상업·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "해운대 한화리조트",
+      "category": "상업·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "종로구 동아일보",
+      "category": "상업·숙박",
+      "contractor": "미래스택"
     },
     {
       "name": "계룡어린이집",
@@ -1381,6 +1551,26 @@
       "name": "통영 힐스테이트",
       "category": "주거·복지",
       "contractor": "(주)명성엔지니어링"
+    },
+    {
+      "name": "전주 기자촌 주택개발단지",
+      "category": "주거·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "e편한세상 여수 글렌츠아파트",
+      "category": "주거·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "마포자이 커뮤니티센터",
+      "category": "주거·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "은평 자이아파트",
+      "category": "주거·복지",
+      "contractor": "미래스택"
     }
   ],
   "gallery": [

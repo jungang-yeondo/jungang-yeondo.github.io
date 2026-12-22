@@ -252,6 +252,10 @@ const LPF_SVG = `<svg viewBox="0 0 760 300" role="img" aria-label="LPF 이음부
   const secs = Object.entries(secCnt).sort((a, b) => b[1] - a[1]).map(([k, n]) => [k, n, `/projects/?cat=${encodeURIComponent(k)}`]);
   if (list(proj.idc).length) secs.push(['데이터센터', list(proj.idc).length, '/projects/#idc']);
   const secGrid = secs.length ? `<div class="wrap"><div class="secgrid" style="--mc:${secs.length % 4 === 0 || secs.length % 3 !== 0 ? 4 : 3}">${secs.map(([k, n, h]) => `<a href="${h}" aria-label="${esc(k)} 대표 현장 ${n}곳 보기"><b>${n}<i>곳</i></b><span>${esc(k)}</span></a>`).join('')}</div><p class="secnote">대표 납품 현장 기준 · 누르면 분야별 실적으로 이동</p></div>` : '';
+  // 대표 납품 현장 띠: 정부·공공기관 대표 현장 이름 (기관 상징·로고 없이 글자만)
+  const GOV = '정부·공공기관', GOV_PICK = ['청와대', '한국은행', '대한민국 국가정보원', '서울 시의회', '감사원', '서울시 교육청'];
+  const gov = GOV_PICK.map((n) => list(proj.items).find((p) => p.name === n)).filter(Boolean);
+  const govBand = gov.length ? `<section class="govb" aria-label="대표 납품 현장"><div class="wrap"><div class="govb-l"><span class="label" style="margin:0">Featured Projects</span><b>대표 납품 현장</b></div><ul>${gov.map((p) => `<li>${esc(p.name.replace(/^대한민국\s+/, '').replace(/^서울\s+시의회$/, '서울시의회').replace(/^서울시\s+교육청$/, '서울시교육청'))}</li>`).join('')}</ul><a class="govb-m" href="/projects/?cat=${encodeURIComponent(GOV)}">외 13,000곳 이상 <span aria-hidden="true">→</span></a></div></section>` : '';
   const row = (a) => a.join('') + a.join('');
   const photos = list(home.project_photos).slice(0, 3).map((p) => `<figure>${img(p.image, p.caption)}<figcaption><b>${esc(p.caption)}</b><span>${esc(p.year)}</span></figcaption></figure>`).join('');
   const ip = list(proj.patents).filter((p) => p.home).slice(0, 4).map((p) => `<div class="r"><span class="k">${esc(p.type)}</span><b>${esc(p.title)}</b><span class="n">${esc(p.number)}</span><span class="y">${esc(p.year)}</span></div>`).join('');
@@ -275,6 +279,7 @@ const LPF_SVG = `<svg viewBox="0 0 760 300" role="img" aria-label="LPF 이음부
   </div></div>
 </section>
 
+${govBand}
 <section class="pts" aria-label="중앙연도 강점"><div class="wrap"><a href="/projects/"><b class="num">13,000<sup>+</sup></b><span>전국 납품 현장</span></a><a href="/product/lpf/"><b>LPF 특허</b><span>특허 받은 기밀연도</span></a><a href="/business/facility/"><b>자체 공장</b><span>CNC 레이저 · 자동 심 용접</span></a><a href="/support/faq/"><b>평일 3일</b><span>제작 · 전국 배송</span><small>물량·관경에 따라 당겨지거나 늦어질 수 있습니다</small></a></div></section>
 <section class="sec"><div class="wrap about">
   <div class="plate">${img(home.about_image, site.short_name)}</div>

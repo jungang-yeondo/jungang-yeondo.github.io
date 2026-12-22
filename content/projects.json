@@ -483,6 +483,26 @@
       "contractor": "미래스택"
     },
     {
+      "name": "양주시 농협기술센터",
+      "category": "정부·공공기관",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "도곡1동 주민센터",
+      "category": "정부·공공기관",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "서소문 공공청사",
+      "category": "정부·공공기관",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "수원 매산행정복지센터",
+      "category": "정부·공공기관",
+      "contractor": "한신테크"
+    },
+    {
       "name": "동두천 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
@@ -571,6 +591,21 @@
       "name": "용산 간부숙소",
       "category": "군사",
       "contractor": "미래스택"
+    },
+    {
+      "name": "김포 군부대",
+      "category": "군사",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "국군 방첩사령부",
+      "category": "군사",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "다락대 동원훈련장",
+      "category": "군사",
+      "contractor": "한신테크"
     },
     {
       "name": "서울아산병원",
@@ -713,6 +748,21 @@
       "contractor": "미래스택"
     },
     {
+      "name": "분당차병원",
+      "category": "의료",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "춘천 성심병원",
+      "category": "의료",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "강동미즈병원",
+      "category": "의료",
+      "contractor": "한신테크"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -826,6 +876,11 @@
       "name": "포항 해도동 근생체육센터",
       "category": "문화·체육",
       "contractor": "미래스택"
+    },
+    {
+      "name": "송파구민회관",
+      "category": "문화·체육",
+      "contractor": "한신테크"
     },
     {
       "name": "숙명여자대학교",
@@ -948,6 +1003,36 @@
       "contractor": "미래스택"
     },
     {
+      "name": "선문대학교 아산캠퍼스",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "세종대학교 학생회관",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "양양 을지인력개발원",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "연세대학교 원주의과대학",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "숙명여대 국제1관",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "서울 은진초등학교",
+      "category": "교육",
+      "contractor": "한신테크"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -996,6 +1081,11 @@
       "name": "서초 기아자동차 주차복합건물",
       "category": "교통",
       "contractor": "미래스택"
+    },
+    {
+      "name": "수도권 철도차량 정비단",
+      "category": "교통",
+      "contractor": "한신테크"
     },
     {
       "name": "SK하이닉스",
@@ -1363,6 +1453,61 @@
       "contractor": "미래스택"
     },
     {
+      "name": "KT 분당 본사타워",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "샘표식품 영동공장",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "태성 안산공장",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "(주)트윈켐",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "아이테코 하남 지식산업센터",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "KT 주안빌딩",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "KT 도봉빌딩",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "(주)옻가네",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "성남 지식산업센터",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "KT 구로타워",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "LG유플러스 대전 탄방국사",
+      "category": "산업",
+      "contractor": "한신테크"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -1426,6 +1571,11 @@
       "name": "광주 광기술원",
       "category": "연구",
       "contractor": "미래스택"
+    },
+    {
+      "name": "KT 우면연구센터",
+      "category": "연구",
+      "contractor": "한신테크"
     },
     {
       "name": "부산 롯데월드",
@@ -1496,6 +1646,51 @@
       "name": "종로구 동아일보",
       "category": "상업·숙박",
       "contractor": "미래스택"
+    },
+    {
+      "name": "청담동 티파니앤코",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "롯데마트 상록점",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "대치동 신안빌딩",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "서울 중구 배재빌딩",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "신한은행 광화문지점",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "성남 센트럴비즈타워",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "모수 서울",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "알파리움타워",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "샹제리제센터빌딩",
+      "category": "상업·숙박",
+      "contractor": "한신테크"
     },
     {
       "name": "계룡어린이집",
@@ -1571,6 +1766,26 @@
       "name": "은평 자이아파트",
       "category": "주거·복지",
       "contractor": "미래스택"
+    },
+    {
+      "name": "신길 가족행복타운",
+      "category": "주거·복지",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "여의도 굿피플복지센터",
+      "category": "주거·복지",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "도곡동 우성캐릭터199 오피스텔",
+      "category": "주거·복지",
+      "contractor": "한신테크"
+    },
+    {
+      "name": "천안 파크밸리 동일하이빌",
+      "category": "주거·복지",
+      "contractor": "한신테크"
     }
   ],
   "gallery": [

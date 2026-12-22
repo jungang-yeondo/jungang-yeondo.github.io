@@ -312,7 +312,7 @@ ${govBand}
 <section class="sec"><div class="wrap">
   <div class="headrow"><div><div class="label">Projects</div><h2 class="h2">${br(home.projects_title)}</h2></div><a class="arrow" href="/projects/" style="margin-top:0">납품실적 전체</a></div>
 </div>
-  <div class="marq" aria-hidden="true"><div class="row">${row(names.slice(0, half))}</div><div class="row rev">${row(names.slice(half))}</div></div>
+  <div class="marq" aria-hidden="true"><div class="row" style="animation-duration:${Math.round(half * 1.8)}s">${row(names.slice(0, half))}</div><div class="row rev" style="animation-duration:${Math.round((names.length - half) * 2.1)}s">${row(names.slice(half))}</div></div>
   ${secGrid}
 <div class="wrap"><div class="pgrid">${photos}</div></div></section>
 

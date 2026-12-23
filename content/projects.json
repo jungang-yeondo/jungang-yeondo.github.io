@@ -968,6 +968,11 @@
       "contractor": "미래스택"
     },
     {
+      "name": "익산종합병원",
+      "category": "의료·복지",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -1178,7 +1183,7 @@
       "contractor": "미래스택"
     },
     {
-      "name": "흥성 장애인 수영장",
+      "name": "홍성 장애인수영장",
       "category": "문화·체육",
       "contractor": "미래스택"
     },
@@ -1211,6 +1216,11 @@
       "name": "전주 다목적체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
+    },
+    {
+      "name": "고양성당",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
     },
     {
       "name": "숙명여자대학교",
@@ -1463,7 +1473,7 @@
       "contractor": "미래스택"
     },
     {
-      "name": "철곡초등학교",
+      "name": "칠곡초등학교",
       "category": "교육",
       "contractor": "미래스택"
     },
@@ -1481,6 +1491,11 @@
       "name": "충암고등학교",
       "category": "교육",
       "contractor": "미래스택"
+    },
+    {
+      "name": "카이스트",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
     },
     {
       "name": "대구 차량기지 사업소",
@@ -1578,7 +1593,7 @@
       "contractor": "미래스택"
     },
     {
-      "name": "LG에너지솔루션 오창",
+      "name": "LG에너지솔루션 오창 1공장",
       "category": "산업",
       "contractor": "(주)중앙이엔지"
     },
@@ -2248,6 +2263,81 @@
       "contractor": "미래스택"
     },
     {
+      "name": "풍림유화공업",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "태경식품",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "식사동 데이터센터",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "동진쎄미켐",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "전주 효성공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "화성 보일러공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "LG에너지솔루션 오창 2공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "화성 노루오토코팅",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "노리터리 천안공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "오송 피에프네이처",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "구리 갈매 지식산업센터",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "오창 LG화학",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "안산 백신공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "동광제약 평택공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "안성 금화피앤에스",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -2351,6 +2441,16 @@
       "name": "대전 SK연구동",
       "category": "연구",
       "contractor": "미래스택"
+    },
+    {
+      "name": "AI지원센터",
+      "category": "연구",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "마곡 S-OIL",
+      "category": "연구",
+      "contractor": "(주)중앙이엔지"
     },
     {
       "name": "부산 롯데월드",
@@ -2563,6 +2663,21 @@
       "contractor": "미래스택"
     },
     {
+      "name": "천안 CGV",
+      "category": "상업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "광주 NH",
+      "category": "상업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "미사 에비뉴어",
+      "category": "상업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "KTX스테이 속초",
       "category": "주거·숙박",
       "contractor": "용문엔지니어링"
@@ -2756,6 +2871,51 @@
       "name": "홍천 맥스모텔",
       "category": "주거·숙박",
       "contractor": "미래스택"
+    },
+    {
+      "name": "평택 더퍼스트",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "경산 아이파크",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "부산 디오션오피스텔",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "양평동 오피스텔",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "안산 힐스테이트",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "당진 동부센트레빌",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "오류동 오피스텔",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "원주 제일풍경채",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "중림동 오피스텔",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
     }
   ],
   "gallery": [

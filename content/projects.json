@@ -503,6 +503,21 @@
       "contractor": "한신테크"
     },
     {
+      "name": "원주시청",
+      "category": "정부·공공기관",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "강천면 주민센터",
+      "category": "정부·공공기관",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "부흥동 주민센터",
+      "category": "정부·공공기관",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "동두천 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
@@ -606,6 +621,16 @@
       "name": "다락대 동원훈련장",
       "category": "군사",
       "contractor": "한신테크"
+    },
+    {
+      "name": "예천 비행장",
+      "category": "군사",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "19전투비행단",
+      "category": "군사",
+      "contractor": "용문엔지니어링"
     },
     {
       "name": "서울아산병원",
@@ -763,6 +788,21 @@
       "contractor": "한신테크"
     },
     {
+      "name": "안동 공공의료원",
+      "category": "의료",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "의정부 성모병원",
+      "category": "의료",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "보라매병원",
+      "category": "의료",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -881,6 +921,31 @@
       "name": "송파구민회관",
       "category": "문화·체육",
       "contractor": "한신테크"
+    },
+    {
+      "name": "동탄 은혜와진리교회",
+      "category": "문화·체육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "오창 국민체육센터",
+      "category": "문화·체육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "한국체육대학교 수영장",
+      "category": "문화·체육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "안디옥교회",
+      "category": "문화·체육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "영동 어울림센터",
+      "category": "문화·체육",
+      "contractor": "용문엔지니어링"
     },
     {
       "name": "숙명여자대학교",
@@ -1049,6 +1114,41 @@
     },
     {
       "name": "한국외대 교수회관",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "한국과학기술원",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "한양대학교",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "코레일인재개발원 영주교육원",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "수안보 한전연수원",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "음성 감곡초등학교",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "아산 인재개발원",
+      "category": "교육",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "청주 덕성초등학교",
       "category": "교육",
       "contractor": "용문엔지니어링"
     },
@@ -1533,6 +1633,36 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "LG전자 평택공장",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "현대트랜시스 성연공장",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "공주 발전소",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "(주)케이씨텍 제7공장",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "동국제약 광혜원공장",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "평택 LG디지털파크",
+      "category": "산업",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -1601,6 +1731,16 @@
       "name": "KT 우면연구센터",
       "category": "연구",
       "contractor": "한신테크"
+    },
+    {
+      "name": "농업유전자원센터",
+      "category": "연구",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "국립농업과학원",
+      "category": "연구",
+      "contractor": "용문엔지니어링"
     },
     {
       "name": "부산 롯데월드",
@@ -1723,6 +1863,46 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "위워크타워",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "라마다호텔",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "코스트코 일산점",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "건영백화점",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "문정프라자",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "진영백화점",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "대구 NC백화점",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "충주 수정목욕탕",
+      "category": "상업·숙박",
+      "contractor": "용문엔지니어링"
+    },
+    {
       "name": "계룡어린이집",
       "category": "주거·복지",
       "contractor": "화성산업"
@@ -1816,6 +1996,21 @@
       "name": "천안 파크밸리 동일하이빌",
       "category": "주거·복지",
       "contractor": "한신테크"
+    },
+    {
+      "name": "군산 주상복합",
+      "category": "주거·복지",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "삼익빌라",
+      "category": "주거·복지",
+      "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "세곡 복지관",
+      "category": "주거·복지",
+      "contractor": "용문엔지니어링"
     }
   ],
   "gallery": [

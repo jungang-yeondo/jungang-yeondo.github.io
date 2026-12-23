@@ -543,6 +543,46 @@
       "contractor": "성운엔지니어링"
     },
     {
+      "name": "원주 건강보험공단 2청사",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "종암 경찰서",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "용인시청 행정타운",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "경기도청 북부청사",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "나라키움 남양주 복합청사",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "정읍 수질오염방지시설",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "제주 환경자원순환센터",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "원주교도소 후생동",
+      "category": "정부·공공기관",
+      "contractor": "미래스택"
+    },
+    {
       "name": "동두천 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
@@ -661,6 +701,16 @@
       "name": "양주 교현훈련장",
       "category": "군사",
       "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "춘천 미사일 군부대",
+      "category": "군사",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "파주 군부대",
+      "category": "군사",
+      "contractor": "미래스택"
     },
     {
       "name": "서울아산병원",
@@ -893,6 +943,31 @@
       "contractor": "성운엔지니어링"
     },
     {
+      "name": "국립소방병원",
+      "category": "의료·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "구미 남통동 요양병원",
+      "category": "의료·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "오시리아 메디타운",
+      "category": "의료·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "거붕백병원",
+      "category": "의료·복지",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "삼성 DC 제4어린이집",
+      "category": "의료·복지",
+      "contractor": "미래스택"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -1076,6 +1151,66 @@
       "name": "수원 월드컵경기장 스포츠센터",
       "category": "문화·체육",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "송정 복합체육센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "쌍문동 다목적체육센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "신길동 도서관",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "정읍 체육트레이닝센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "울주 종합체육관",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "흥성 장애인 수영장",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "인천해양박물관",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "용산 문화센터",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "구리 교문도서관",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "잠실야구장",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "안산 호수공원 생존 실내수영장",
+      "category": "문화·체육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "전주 다목적체육관",
+      "category": "문화·체육",
+      "contractor": "미래스택"
     },
     {
       "name": "숙명여자대학교",
@@ -1316,6 +1451,36 @@
       "name": "계양 양촌초등학교",
       "category": "교육",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "고려대 정릉캠퍼스",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "김포 운일고등학교",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "철곡초등학교",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "용산 철도고등학교",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "한국교원대학교",
+      "category": "교육",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "충암고등학교",
+      "category": "교육",
+      "contractor": "미래스택"
     },
     {
       "name": "대구 차량기지 사업소",
@@ -1983,6 +2148,106 @@
       "contractor": "성운엔지니어링"
     },
     {
+      "name": "양주 흥성섬유",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "구미 영도벨벳공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "김포 청솔산업",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "정읍 태곡유지공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "김포 세광 EPS공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "부산 농심공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "KBF(주) 김해공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "삼일CNS 충주공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "광주 기아자동차",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "화성 기아자동차",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "화성 현대트랜시스",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "이천 부필리 물류센터",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "이천 아이포스트공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "양산 대원클리닝 세탁공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "익산 위바이옴 GMP공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "썬화인글로벌",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "한국팜비오 충주공장",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "음성 목우촌",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "쉥커코리아 글로벌배송센터",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "구로 코오롱 사이언스밸리 2차",
+      "category": "산업",
+      "contractor": "미래스택"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -2066,6 +2331,26 @@
       "name": "병점 농업기술원",
       "category": "연구",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "인천 국립환경과학원",
+      "category": "연구",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "용인 램리서치 R&D센터 KCT 오피스동",
+      "category": "연구",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "한국의류시험연구원 오송사옥",
+      "category": "연구",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "대전 SK연구동",
+      "category": "연구",
+      "contractor": "미래스택"
     },
     {
       "name": "부산 롯데월드",
@@ -2253,6 +2538,31 @@
       "contractor": "성운엔지니어링"
     },
     {
+      "name": "이마트 서수원점",
+      "category": "상업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "용인 카카오캠퍼스",
+      "category": "상업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "유풍빌딩",
+      "category": "상업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "서대문 골든타워빌딩",
+      "category": "상업",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "대리비와이씨 사옥",
+      "category": "상업",
+      "contractor": "미래스택"
+    },
+    {
       "name": "KTX스테이 속초",
       "category": "주거·숙박",
       "contractor": "용문엔지니어링"
@@ -2386,6 +2696,66 @@
       "name": "우이동 안토리조트",
       "category": "주거·숙박",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "음성 푸르지오",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "창원 북면 유니시티",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "전주 에코시티 커뮤니티센터",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "진주 가좌 LH행복주택",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "마포 뉴메드오피스텔",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "마포 한신오피스텔",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "대방 대림아파트",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "삼화에코빌",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "한남동 K주택",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "부산 더비치 푸르지오 써밋",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "홍천 카사디아 마운트나인 리조트",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
+    },
+    {
+      "name": "홍천 맥스모텔",
+      "category": "주거·숙박",
+      "contractor": "미래스택"
     }
   ],
   "gallery": [

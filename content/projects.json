@@ -2303,11 +2303,6 @@
       "contractor": "(주)중앙이엔지"
     },
     {
-      "name": "노리터리 천안공장",
-      "category": "산업",
-      "contractor": "(주)중앙이엔지"
-    },
-    {
       "name": "오송 피에프네이처",
       "category": "산업",
       "contractor": "(주)중앙이엔지"
@@ -2673,11 +2668,6 @@
       "contractor": "(주)중앙이엔지"
     },
     {
-      "name": "미사 에비뉴어",
-      "category": "상업",
-      "contractor": "(주)중앙이엔지"
-    },
-    {
       "name": "KTX스테이 속초",
       "category": "주거·숙박",
       "contractor": "용문엔지니어링"
@@ -2914,6 +2904,11 @@
     },
     {
       "name": "중림동 오피스텔",
+      "category": "주거·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "미사역 헤리움 애비뉴어",
       "category": "주거·숙박",
       "contractor": "(주)중앙이엔지"
     }

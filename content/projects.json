@@ -633,6 +633,11 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "양주 교현훈련장",
+      "category": "군사",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "서울아산병원",
       "category": "의료",
       "contractor": "(주)중앙이엔지"
@@ -803,6 +808,21 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "강남 세브란스병원",
+      "category": "의료",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "성남시의료원",
+      "category": "의료",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "아주대학교병원",
+      "category": "의료",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "잠실 실내체육관",
       "category": "문화·체육",
       "contractor": "미래스택"
@@ -946,6 +966,41 @@
       "name": "영동 어울림센터",
       "category": "문화·체육",
       "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "잠실 주경기장",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "탄천체육관",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "양주 예향교회",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "팽성체육관",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "응암도서관",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "석수체육관",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "청도 상상마루",
+      "category": "문화·체육",
+      "contractor": "(주)중앙이엔지"
     },
     {
       "name": "숙명여자대학교",
@@ -1153,6 +1208,36 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "중앙대학교 기숙사",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "수원 성균관대 기숙사",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "경안초등학교",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "서울 성균관대",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "아주대학교",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "한국교통대학교 증평캠퍼스",
+      "category": "교육",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -1206,6 +1291,21 @@
       "name": "수도권 철도차량 정비단",
       "category": "교통",
       "contractor": "한신테크"
+    },
+    {
+      "name": "부산 1터널",
+      "category": "교통",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "부산 2터널",
+      "category": "교통",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "창동민자역사",
+      "category": "교통",
+      "contractor": "(주)중앙이엔지"
     },
     {
       "name": "SK하이닉스",
@@ -1663,6 +1763,121 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "당진 지엔씨공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "KDF 보령공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "서정산업",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "경동나비엔 이천",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "오뚜기 라면공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "부산 쿠팡물류센터",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "익산 국민상사",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "플랜에이 안동현장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "원주 제네웰공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "예산 대달산업",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "여수 SFC공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "보령발전소",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "디에이피공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "미래지에스",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "군포 지식산업센터",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "안성 CDC물류센터",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "강서 SK브로드밴드",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "엔코스",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "인터코스코리아",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "예산 디엔케이컴텍 공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "리더스 테이프공장",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "김포 뉴겐코스메틱",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "혜성디에스",
+      "category": "산업",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -1903,6 +2118,56 @@
       "contractor": "용문엔지니어링"
     },
     {
+      "name": "더 피나클 강남",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "오산 롯데마트",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "파주 농협청사",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "타워8",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "케이트윈타워",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "명동 눈스퀘어",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "고덕동 인후타워",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "(주)농협네트웍스",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "한국교직원공제회 경기회관",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "GS서초타워",
+      "category": "상업·숙박",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
       "name": "계룡어린이집",
       "category": "주거·복지",
       "contractor": "화성산업"
@@ -2011,6 +2276,31 @@
       "name": "세곡 복지관",
       "category": "주거·복지",
       "contractor": "용문엔지니어링"
+    },
+    {
+      "name": "부산 어반센트 데시앙",
+      "category": "주거·복지",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "방배 6구역",
+      "category": "주거·복지",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "인천 신흥동 라온건설 아파트",
+      "category": "주거·복지",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "강서경찰서 어린이집",
+      "category": "주거·복지",
+      "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "반포아파트",
+      "category": "주거·복지",
+      "contractor": "(주)중앙이엔지"
     }
   ],
   "gallery": [

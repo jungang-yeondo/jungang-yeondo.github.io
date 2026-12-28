@@ -120,20 +120,20 @@
       "dest": "필리핀",
       "product": "STS 3중관 (보온 없음)",
       "size": "내부관 Ø900 (0.8t) · 중간관 Ø950 (0.6t) · 외부관 Ø1000 (0.6t)",
-      "period": "2026년 11월",
-      "status": "포장 완료 · 출고 준비 중",
+      "period": "2026년 11월 ~ 12월",
+      "status": "출고 완료 (화물차 8대)",
       "cover": "/uploads/export-phl3-06.jpg",
-      "blog": "",
-      "intro": "삼성엔지니어링 프로젝트로 필리핀에 출하되는 연도입니다.\n발주처 검수를 마친 뒤, 긴 해상 운송에 맞춰 수출 전용으로 포장했습니다.",
-      "desc": "중앙연도 해외 수출 — 삼성엔지니어링 프로젝트로 필리핀에 수출하는 연도. 발주처 검수, 팔레트 적재, 랩 포장, 열처리 받침목, 방습제, 맞춤 목상자까지 수출 포장 과정을 소개합니다.",
+      "blog": "https://blog.naver.com/jungangyeondo/224533985872",
+      "intro": "삼성엔지니어링 프로젝트로 필리핀에 출하된 연도입니다.\n발주처 검수를 마친 뒤 긴 해상 운송에 맞춰 수출 전용으로 포장했고, 2026년 12월 28일 화물차 8대에 나눠 출고했습니다.",
+      "desc": "중앙연도 해외 수출 — 삼성엔지니어링 프로젝트로 필리핀에 수출하는 연도. 발주처 검수, 팔레트 적재, 랩 포장, 열처리 받침목, 방습제, 맞춤 목상자까지 수출 포장과 출고 과정을 소개합니다.",
       "title_en": "Chimney export to the Philippines",
       "project_en": "Samsung E&A",
       "dest_en": "Philippines",
       "product_en": "Stainless steel triple-wall flue (uninsulated)",
       "size_en": "Inner Ø900 (0.8 mm) · Middle Ø950 (0.6 mm) · Outer Ø1000 (0.6 mm)",
-      "period_en": "November 2026",
-      "status_en": "Packed · Awaiting dispatch",
-      "intro_en": "Double-wall chimney sections made for a Samsung E&A project in the Philippines, inspected by the client and packed in our yard for long sea transport.",
+      "period_en": "November – December 2026",
+      "status_en": "Dispatched (8 trucks)",
+      "intro_en": "Triple-wall chimney sections made for a Samsung E&A project in the Philippines, inspected by the client, packed in our yard for long sea transport and dispatched on 8 trucks on 28 December 2026.",
       "desc_en": "JUNGANG YEONDO export to the Philippines for a Samsung E&A project: palletizing, stretch wrapping, heat-treated timber blocking and custom wooden crates for sea transport.",
       "steps": [
         {
@@ -305,6 +305,41 @@
             },
             {
               "image": "/uploads/export-phl3-06.jpg"
+            }
+          ]
+        },
+        {
+          "title": "출고 · 상차",
+          "text": "현지 통관 일정에 맞춰 출고했습니다.\n지게차로 상자를 하나씩 들어 화물차에 옮겨 싣고, 큰 상자는 무게중심을 맞춰 적재함 앞쪽부터, 남는 공간은 작은 상자로 채워 흔들리지 않게 했습니다.\n한 차에 3박스씩, 모두 8대에 나눠 실어 보냈습니다.",
+          "title_en": "Dispatch & truck loading",
+          "text_en": "Dispatch was timed to the customs schedule in the Philippines.\nEach crate was lifted onto the trucks by forklift, heavy crates first at the front for balance, with smaller crates filling the gaps.\nThree crates per truck, eight trucks in total.",
+          "photos": [
+            {
+              "image": "/uploads/export-phl4-01.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-02.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-03.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-04.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-05.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-06.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-07.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-08.jpg"
+            },
+            {
+              "image": "/uploads/export-phl4-09.jpg"
             }
           ]
         }

@@ -618,6 +618,26 @@
       "contractor": "미래스택"
     },
     {
+      "name": "창원 보호관찰소",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "부산환경공단",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "마산 우체국",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "기술신용보증기금",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "동두천 미군부대",
       "category": "군사",
       "contractor": "통일로이엔지"
@@ -695,7 +715,7 @@
     {
       "name": "진주 공군 교육 사령부",
       "category": "군사",
-      "contractor": "(주)명성엔지니어링"
+      "contractor": "(주)명성엔지니어링 · 신원엔지니어링"
     },
     {
       "name": "충주비행장",
@@ -746,6 +766,16 @@
       "name": "파주 군부대",
       "category": "군사",
       "contractor": "미래스택"
+    },
+    {
+      "name": "진해 군부대",
+      "category": "군사",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "부사관 교육생 숙소",
+      "category": "군사",
+      "contractor": "신원엔지니어링"
     },
     {
       "name": "서울아산병원",
@@ -810,7 +840,7 @@
     {
       "name": "천안 순천향병원",
       "category": "의료·복지",
-      "contractor": "화성산업"
+      "contractor": "화성산업 · 청운기공"
     },
     {
       "name": "보훈병원",
@@ -1006,6 +1036,11 @@
       "name": "익산종합병원",
       "category": "의료·복지",
       "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "경상대병원 응급실",
+      "category": "의료·복지",
+      "contractor": "신원엔지니어링"
     },
     {
       "name": "잠실 실내체육관",
@@ -1256,6 +1291,21 @@
       "name": "고양성당",
       "category": "문화·체육",
       "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "합천 실내수영장",
+      "category": "문화·체육",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "진주 교대수영장",
+      "category": "문화·체육",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "삼락 체육문화센터",
+      "category": "문화·체육",
+      "contractor": "신원엔지니어링"
     },
     {
       "name": "숙명여자대학교",
@@ -1533,6 +1583,21 @@
       "contractor": "(주)중앙이엔지"
     },
     {
+      "name": "부산대 밀양캠퍼스 기숙사",
+      "category": "교육",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "부산 중앙여자중학교",
+      "category": "교육",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "에코 4유치원",
+      "category": "교육",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -1555,7 +1620,7 @@
     {
       "name": "김해공항",
       "category": "교통",
-      "contractor": "(주)명성엔지니어링"
+      "contractor": "(주)명성엔지니어링 · 신원엔지니어링"
     },
     {
       "name": "북천안 휴게소",
@@ -1600,12 +1665,17 @@
     {
       "name": "창동민자역사",
       "category": "교통",
-      "contractor": "(주)중앙이엔지"
+      "contractor": "(주)중앙이엔지 · 청운기공"
     },
     {
       "name": "영종도 대한항공",
       "category": "교통",
       "contractor": "성운엔지니어링"
+    },
+    {
+      "name": "감만동 부두",
+      "category": "교통",
+      "contractor": "신원엔지니어링"
     },
     {
       "name": "SK하이닉스",
@@ -2368,6 +2438,46 @@
       "contractor": "(주)중앙이엔지"
     },
     {
+      "name": "세종 KT&G공장",
+      "category": "산업",
+      "contractor": "청운기공"
+    },
+    {
+      "name": "사천 에어로코텍",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "씨드바이오 공장",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "DY파워 공장",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "삼성중공업 생산지원관",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "(주)성문 공장",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "티케이지 에코머티리얼 공장",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "범한자동차",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -2483,9 +2593,14 @@
       "contractor": "(주)중앙이엔지"
     },
     {
+      "name": "한국 우주항공개발센터",
+      "category": "연구",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "부산 롯데월드",
       "category": "상업",
-      "contractor": "(주)중앙이엔지"
+      "contractor": "(주)중앙이엔지 · 신원엔지니어링"
     },
     {
       "name": "서울 신라호텔 면세점",
@@ -2701,6 +2816,21 @@
       "name": "광주 NH",
       "category": "상업",
       "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "창동 이마트",
+      "category": "상업",
+      "contractor": "청운기공"
+    },
+    {
+      "name": "KT&G타워",
+      "category": "상업",
+      "contractor": "청운기공"
+    },
+    {
+      "name": "대치동 KT&G",
+      "category": "상업",
+      "contractor": "청운기공"
     },
     {
       "name": "KTX스테이 속초",
@@ -2946,6 +3076,31 @@
       "name": "미사역 헤리움 애비뉴어",
       "category": "주거·숙박",
       "contractor": "(주)중앙이엔지"
+    },
+    {
+      "name": "춘천 프리미엄 빌리브",
+      "category": "주거·숙박",
+      "contractor": "청운기공"
+    },
+    {
+      "name": "김포 풍무동 e편한세상시티",
+      "category": "주거·숙박",
+      "contractor": "청운기공"
+    },
+    {
+      "name": "삼성중공업 사외기숙사",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "울산 주공아파트",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "삼성중공업 3Q동 기숙사",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
     }
   ],
   "gallery": [

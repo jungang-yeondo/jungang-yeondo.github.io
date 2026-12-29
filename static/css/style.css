@@ -801,3 +801,6 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .govb-m span{color:var(--red)}
 @media (min-width:1101px){.govb ul{flex-wrap:nowrap}}
 @media (max-width:860px){.govb .wrap{flex-direction:column;align-items:flex-start;gap:14px}.govb ul{row-gap:8px;column-gap:10px}.govb li{font-size:17px}.govb li:not(:last-child)::after{margin-left:10px}}
+/* 다크 모드: 구역 배경색이 바뀌는 경계를 그라데이션으로 부드럽게 (경계선 없앰) */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root:not([data-theme="light"]) .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root:not([data-theme="light"]) .govb{border-bottom:0}}
+:root[data-theme="dark"] :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root[data-theme="dark"] .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root[data-theme="dark"] .govb{border-bottom:0}

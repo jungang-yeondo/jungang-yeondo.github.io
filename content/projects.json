@@ -633,7 +633,17 @@
       "contractor": "신원엔지니어링"
     },
     {
-      "name": "기술신용보증기금",
+      "name": "기술보증기금",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "수영경찰서",
+      "category": "정부·공공기관",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "부산 본부세관",
       "category": "정부·공공기관",
       "contractor": "신원엔지니어링"
     },
@@ -1598,6 +1608,11 @@
       "contractor": "신원엔지니어링"
     },
     {
+      "name": "창원 진해통합중학교",
+      "category": "교육",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "대구 차량기지 사업소",
       "category": "교통",
       "contractor": "미래스택"
@@ -1750,7 +1765,7 @@
     {
       "name": "한화 에어로스페이스",
       "category": "산업",
-      "contractor": "화성산업 · (주)상우플랜"
+      "contractor": "화성산업 · (주)상우플랜 · 신원엔지니어링"
     },
     {
       "name": "김제 스마트팜 혁신밸리",
@@ -2478,6 +2493,16 @@
       "contractor": "신원엔지니어링"
     },
     {
+      "name": "(주)웰크론 김해공장",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "(주)화승코퍼레이션",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -2594,6 +2619,11 @@
     },
     {
       "name": "한국 우주항공개발센터",
+      "category": "연구",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "국립식량과학원",
       "category": "연구",
       "contractor": "신원엔지니어링"
     },
@@ -3099,6 +3129,21 @@
     },
     {
       "name": "삼성중공업 3Q동 기숙사",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "삼성중공업 L동 기숙사",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "삼성중공업 한내관",
+      "category": "주거·숙박",
+      "contractor": "신원엔지니어링"
+    },
+    {
+      "name": "서면 쉼모텔",
       "category": "주거·숙박",
       "contractor": "신원엔지니어링"
     }

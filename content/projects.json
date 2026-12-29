@@ -2503,6 +2503,11 @@
       "contractor": "신원엔지니어링"
     },
     {
+      "name": "삼성중공업 한내관",
+      "category": "산업",
+      "contractor": "신원엔지니어링"
+    },
+    {
       "name": "대전 테크노파크 바이오센터",
       "category": "연구",
       "contractor": "화성산업"
@@ -3134,11 +3139,6 @@
     },
     {
       "name": "삼성중공업 L동 기숙사",
-      "category": "주거·숙박",
-      "contractor": "신원엔지니어링"
-    },
-    {
-      "name": "삼성중공업 한내관",
       "category": "주거·숙박",
       "contractor": "신원엔지니어링"
     },

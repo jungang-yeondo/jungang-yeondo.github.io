@@ -804,3 +804,15 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 /* 다크 모드: 구역 배경색이 바뀌는 경계를 그라데이션으로 부드럽게 (경계선 없앰) */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root:not([data-theme="light"]) .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root:not([data-theme="light"]) .govb{border-bottom:0}}
 :root[data-theme="dark"] :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root[data-theme="dark"] .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root[data-theme="dark"] .govb{border-bottom:0}
+/* 메인 강점 4칸: 마우스를 올리면 배경 대신 아래 빨간 선이 왼쪽부터 채워지고 화살표가 살짝 나타남 */
+.pts a{position:relative}
+.pts a:hover{background:none}
+.pts a::after{content:'';position:absolute;left:24px;right:24px;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left center;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pts a:first-child::after{left:0}
+.pts a::before{content:'→';position:absolute;top:30px;right:24px;font-size:18px;line-height:1;color:var(--red);opacity:0;transform:translateX(-8px);transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.pts b{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.pts a:hover::after,.pts a:focus-visible::after{transform:scaleX(1)}
+.pts a:hover::before,.pts a:focus-visible::before{opacity:1;transform:none}
+.pts a:hover b,.pts a:focus-visible b{transform:translateY(-3px)}
+@media (hover:none){.pts a::before,.pts a::after{display:none}}
+@media (prefers-reduced-motion:reduce){.pts a::after,.pts a::before,.pts b{transition:none}}

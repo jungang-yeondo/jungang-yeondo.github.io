@@ -623,8 +623,8 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .secgrid b{display:block;font-family:var(--font-en);font-size:34px;font-weight:500;line-height:1.1;transition:color .2s}
 .secgrid b i{font-style:normal;font-family:var(--font-body);font-size:14px;margin-left:2px;color:var(--muted)}
 .secgrid span{font-size:14px;color:var(--muted)}
-.secgrid a:hover,.secgrid a:focus-visible{background:var(--bg-2);outline:none;box-shadow:inset 0 0 0 1px var(--red)}
-.secgrid a:hover b,.secgrid a:focus-visible b,.secgrid a:hover::after,.secgrid a:focus-visible::after{color:var(--red);opacity:1}
+.secgrid a:hover,.secgrid a:focus-visible{background:var(--bg-2);outline:none;box-shadow:inset 0 1px 0 var(--sheen-line)}
+.secgrid a:hover::after,.secgrid a:focus-visible::after{color:var(--ink);opacity:1}
 .secgrid a:hover::after{transform:translate(2px,-2px)}
 .secnote{text-align:center;color:color-mix(in srgb,var(--ink) 72%,transparent);font-size:13.5px;margin:12px 0 0}
 #idc,#filters{scroll-margin-top:150px}
@@ -801,18 +801,15 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .govb-m span{color:var(--red)}
 @media (min-width:1101px){.govb ul{flex-wrap:nowrap}}
 @media (max-width:860px){.govb .wrap{flex-direction:column;align-items:flex-start;gap:14px}.govb ul{row-gap:8px;column-gap:10px}.govb li{font-size:17px}.govb li:not(:last-child)::after{margin-left:10px}}
-/* 다크 모드: 구역 배경색이 바뀌는 경계를 그라데이션으로 부드럽게 (경계선 없앰) */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root:not([data-theme="light"]) .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root:not([data-theme="light"]) .govb{border-bottom:0}}
-:root[data-theme="dark"] :is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}:root[data-theme="dark"] .eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}:root[data-theme="dark"] .govb{border-bottom:0}
-/* 메인 강점 4칸: 마우스를 올리면 배경 대신 아래 빨간 선이 왼쪽부터 채워지고 화살표가 살짝 나타남 */
-.pts a{position:relative}
-.pts a:hover{background:none}
-.pts a::after{content:'';position:absolute;left:24px;right:24px;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left center;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.pts a:first-child::after{left:0}
-.pts a::before{content:'→';position:absolute;top:30px;right:24px;font-size:18px;line-height:1;color:var(--red);opacity:0;transform:translateX(-8px);transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1)}
+/* 구역 배경색이 바뀌는 경계를 그라데이션으로 부드럽게 (경계선 없앰 · 사이트는 항상 남색 배경) */
+:is(.sec.tint,.pts){background:linear-gradient(180deg,var(--bg) 0,var(--bg-2) min(180px,35%),var(--bg-2) max(calc(100% - 180px),65%),var(--bg) 100%);border-bottom:0}.eng{background:linear-gradient(180deg,var(--bg) 0,var(--dark) min(180px,35%),var(--dark) max(calc(100% - 180px),65%),var(--bg) 100%)}.govb{border-bottom:0}
+/* 메인 강점 4칸 · 분야별 숫자 칸: 마우스를 올리면 스테인리스 판에 빛이 스치듯 광택이 한 번 지나감 */
+:root{--sheen:rgba(255,255,255,.16);--sheen-line:rgba(255,255,255,.35)}
+@keyframes sheen{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
+.pts a,.secgrid a{position:relative;overflow:hidden}
+.pts a::after,.secgrid a::before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 35%,var(--sheen) 50%,transparent 65%);transform:translateX(-110%)}
+.pts a:hover::after,.pts a:focus-visible::after,.secgrid a:hover::before,.secgrid a:focus-visible::before{animation:sheen .9s cubic-bezier(.3,.6,.3,1) forwards}
+.pts a:hover,.pts a:focus-visible{background:linear-gradient(180deg,rgba(255,255,255,.05),transparent);box-shadow:inset 0 1px 0 var(--sheen-line);outline:none}
 .pts b{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.pts a:hover::after,.pts a:focus-visible::after{transform:scaleX(1)}
-.pts a:hover::before,.pts a:focus-visible::before{opacity:1;transform:none}
 .pts a:hover b,.pts a:focus-visible b{transform:translateY(-3px)}
-@media (hover:none){.pts a::before,.pts a::after{display:none}}
-@media (prefers-reduced-motion:reduce){.pts a::after,.pts a::before,.pts b{transition:none}}
+@media (prefers-reduced-motion:reduce){.pts a::after,.secgrid a::before{animation:none!important}.pts b{transition:none}}

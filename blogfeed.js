@@ -10,6 +10,8 @@ try { sharp = require('sharp'); } catch (e) { /* 없으면 원본 사진 그대�
 const BLOG = 'jungangyeondo';
 const CATEGORY = '제작 실적';
 const MAX = 100;
+// 블로그에서 지운 글 번호 (홈페이지 목록에서도 빼기 — 예전 목록에 남아 있어도 다시 안 나오게)
+const HIDE = new Set(['224535349431']);
 const RSS = `https://rss.blog.naver.com/${BLOG}.xml`;
 const IMG_DIR = path.join(__dirname, 'static', 'uploads', 'blog');
 const OUT = path.join(__dirname, 'content', 'blogfeed.json');
@@ -72,7 +74,7 @@ async function keepImage(u) {
     if (tag(it, 'category').replace(/\s/g, '') !== CATEGORY.replace(/\s/g, '')) continue;
     const guid = tag(it, 'guid') || tag(it, 'link');
     const id = (/(\d{6,})/.exec(guid) || [])[1];
-    if (!id) continue;
+    if (!id || HIDE.has(id)) continue;
     const d = new Date(tag(it, 'pubDate'));
     const date = isNaN(d) ? '' : new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10);
     const desc = unesc(tag(it, 'description'));
@@ -116,7 +118,7 @@ async function keepImage(u) {
   const seen = new Set(posts.map((p) => p.id));
   const kept = [];
   for (const p of old) {
-    if (!p || !p.id || seen.has(p.id)) continue;
+    if (!p || !p.id || seen.has(p.id) || HIDE.has(String(p.id))) continue;
     if (p.image && !(await keepImage(p.image))) p.image = '';
     const more = [];
     for (const u of p.more || []) if (await keepImage(u)) more.push(u);

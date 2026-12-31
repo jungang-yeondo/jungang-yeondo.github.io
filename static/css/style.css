@@ -813,3 +813,18 @@ a.f-ph:hover{color:var(--red);border-color:var(--red)}
 .pts b{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .pts a:hover b,.pts a:focus-visible b{transform:translateY(-3px)}
 @media (prefers-reduced-motion:reduce){.pts a::after,.secgrid a::before{animation:none!important}.pts b{transition:none}}
+/* 휴대폰: 조립 과정 2열 · 구성 사진 작게 · 단면 그림 아래 설명 글 (페이지 길이 줄이기) */
+.dm-lg{display:none}
+@media (max-width:760px){
+.facil.asm{display:grid;grid-template-columns:1fr 1fr;gap:22px 12px;align-items:start}
+.facil.asm .row{grid-template-columns:1fr;gap:8px;padding:0;border:0}
+.facil.asm video,.facil.asm .ph img,.facil.asm .ph img.vanim,.facil.asm .ph.mob video,.facil.asm .ph.mob img,.facil.asm .ph.mob img.vanim{aspect-ratio:4/5}
+.facil.asm .tx .en{font-size:11px}.facil.asm .tx b{font-size:16px;margin-bottom:4px}main .facil.asm .tx p{font-size:13.5px;line-height:1.55}
+.lineup2 .row{grid-template-columns:36% minmax(0,1fr);gap:14px;padding:18px 0;align-items:start}
+.lineup2 .ph img,.lineup2 .ph.ic{aspect-ratio:1/1}
+.lineup2 .tx .en{font-size:11px;margin-bottom:4px}.lineup2 .tx b{font-size:18px;margin-bottom:6px}main .lineup2 .tx p{font-size:14px;line-height:1.6;margin-bottom:10px}.lineup2 .tx .f{font-size:16px;padding-top:8px}
+.dm-lg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.duct-wide .dm-lg{padding:0 20px}
+.dm-lg li,.eng .dm-lg li{display:block;padding:10px 12px;border:1px solid var(--line);background:var(--bg-2);font-size:13px;line-height:1.45;color:var(--muted)}
+.dm-lg b,.eng .dm-lg b{display:block;margin:0 0 2px;font-size:14.5px;font-weight:700;color:var(--ink)}
+}
